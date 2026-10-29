@@ -139,6 +139,7 @@
 - [插件开发：发布与一键安装](https://github.com/flizzywine/dsh-tavern/wiki/%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%EF%BC%9A%E5%8F%91%E5%B8%83%E4%B8%8E%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85)
 - [插件开发：常见用法](https://github.com/flizzywine/dsh-tavern/wiki/%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%EF%BC%9A%E5%B8%B8%E8%A7%81%E7%94%A8%E6%B3%95)
 - [插件开发：后台任务与任务表](https://github.com/flizzywine/dsh-tavern/wiki/%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%EF%BC%9A%E5%90%8E%E5%8F%B0%E4%BB%BB%E5%8A%A1%E4%B8%8E%E4%BB%BB%E5%8A%A1%E8%A1%A8)
+- [开发者：设计文档](https://github.com/flizzywine/dsh-tavern/wiki/%E5%BC%80%E5%8F%91%E8%80%85%EF%BC%9A%E8%AE%BE%E8%AE%A1%E6%96%87%E6%A1%A3)
 
 ### [DSH 人物卡](https://github.com/flizzywine/dsh-tavern/wiki/DSH-%E4%BA%BA%E7%89%A9%E5%8D%A1)
 
