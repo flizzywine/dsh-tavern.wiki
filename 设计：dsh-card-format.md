@@ -18,6 +18,17 @@
 
 ZIP 压缩包，后缀 `.dshcard`。分四块：卡本体（兼容 CHARX）、素材包（只放数据）、代码（脚本和插件）、清单。
 
+### 带封面的版本（`.dshcard.png`）
+
+有封面的卡可以把整个 `.dshcard` 接在封面 PNG 后面，后缀 `.dshcard.png`：
+
+- 文件开头是一张完整的 PNG（封面），`tEXt` 块里照 PNG 人物卡的惯例带着 `chara` 和 `ccv3`（内容是 `card.json`）；IEND 之后紧接原样的 `.dshcard`。
+- 系统和聊天软件把它当图片，显示封面；SillyTavern 等读 PNG 人物卡的前端读到 `chara`/`ccv3`，当普通卡打开（没有插件和素材包）；Tavern 识别出后面的档案，导入整张 DSH 人物卡，结果与导入 `.dshcard` 完全相同。
+- ZIP 的偏移量仍按档案自身计算，不用改写：读取时由结束记录的位置算出前面多出的字节数（ZIP64 同样），所以直接把封面和 `.dshcard` 拼起来也能读。
+- 规则：**有封面就用 `.dshcard.png`，没有就保持 `.dshcard`**，两种都能导入。生成工具：`node examples/dshcard-png.mjs 大肥鱼.dshcard`（封面默认取卡里的 `icon/main`，JPEG/WebP 自动转 PNG；没有封面时不生成）。
+- 同样适用于 CHARX：酒馆导出有素材又有封面的卡时，得到 `.charx.png`。
+- 注意：QQ、微信等会重新压缩图片的聊天软件会丢掉 PNG 后面的内容，转发要发「原图」或当文件发。
+
 ```
 大肥鱼.dshcard
 ├─ card.json              Character Card V3，和 CHARX 完全相同；酒馆助手脚本也在这里
@@ -175,7 +186,7 @@ await ctx.tavern.setCastVoice({ gameId, name, provider, voice })
 
 ## 和现有格式、Galgame 分支的兼容
 
-- PNG、JSON、CHARX 照常导入；CHARX 的处理不变（见 tavern-to-galgame.md）。
+- PNG、JSON、CHARX 照常导入；CHARX 的处理不变（见 tavern-to-galgame.md）。PNG 后面接着卡档案（`.dshcard.png`、`.charx.png`）时按档案导入。
 - `extensions.dsh_tavern`：Tavern 已经在用 `cast`；Galgame 分支用了 `schemaVersion`、`assetBindings`（绑定素材包）、`openings`（开场画面）、`stage`（皮肤等）。导入时原样保留不认识的键，导出时不覆盖。`assetBindings.boundPackIds` 和 `dsh.json` 的 `packs` 表达的是同一件事，以后可以互相转换。
 - 导出：人物卡库「导出」提供三种：JSON、CHARX（无代码、只带 CCv3 能放的素材）、DSH 人物卡（全部）。
 
@@ -256,7 +267,7 @@ packs/<包 id>/figures/  sprites/  bundles/  credits/
 
 ## 待定
 
-- 后缀名：`.dshcard` 暂定。
+- 后缀名：`.dshcard`；有封面时 `.dshcard.png`（见「带封面的版本」）。
 - 签名：是否支持作者签名，用来识别"同一作者的更新"。第一版不做。
 - 随卡插件能否依赖全局插件，或依赖 npm 包（第一版：只能用宿主已有的模块，和用户插件规则相同）。
 - 素材包的独立分发与更新（脱离卡单独升级），第一版只做"随卡带入、按摘要去重"。
