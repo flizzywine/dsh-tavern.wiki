@@ -1,6 +1,6 @@
 # 使用文档
 
-[网站私人预览 ↗](https://dsh-tavern.quiet-coot-6811.chatgpt.site) · [安装 ↗](https://github.com/flizzywine/dsh-tavern#快速开始)
+[产品网站 ↗](https://flizzywine.github.io/dsh-tavern/) · [安装 ↗](https://github.com/flizzywine/dsh-tavern#快速开始)
 
 [Skill 参考原文](Skill-参考文档) · [本机开发](本机开发与测试)
 
