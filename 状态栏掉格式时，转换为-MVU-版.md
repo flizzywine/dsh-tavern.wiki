@@ -1,5 +1,7 @@
 # 状态栏掉格式时，转换为 MVU 版
 
+> 格式、字段与限制以 [Skill 参考原文](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/card-to-mvu/references/mvu-format.md) 为准。本页侧重使用流程。
+
 正文内状态栏反复掉格式，或希望把变量更新交给后台时，可以把人物卡转成 MVU 版。
 
 [![把人物卡转成 MVU 版：选择“把人物卡转成 MVU 版”和目标卡后，系统填入转换要求：先复制一份副本再转换，原卡保持不变，候选项改用内置功能。示例请求尚未发送；展示怎样表达目标与确认范围，不代表 Agent 已完成修改。](https://raw.githubusercontent.com/wiki/flizzywine/dsh-tavern/images/convert-mvu-draft.jpg)](https://raw.githubusercontent.com/wiki/flizzywine/dsh-tavern/images/convert-mvu-draft.jpg)

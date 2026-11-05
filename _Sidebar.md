@@ -1,5 +1,9 @@
 # 使用文档
 
+[网站私人预览 ↗](https://dsh-tavern.quiet-coot-6811.chatgpt.site) · [安装 ↗](https://github.com/flizzywine/dsh-tavern#快速开始)
+
+[Skill 参考原文](Skill-参考文档) · [本机开发](本机开发与测试)
+
 [首页](https://github.com/flizzywine/dsh-tavern/wiki) · [功能索引](https://github.com/flizzywine/dsh-tavern/wiki/%E5%8A%9F%E8%83%BD%E7%B4%A2%E5%BC%95)
 
 ### [入门指南](https://github.com/flizzywine/dsh-tavern/wiki/%E4%BA%A7%E5%93%81%E6%A6%82%E8%A7%88)

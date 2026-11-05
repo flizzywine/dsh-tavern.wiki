@@ -1,5 +1,7 @@
 # 把游玩问题交给 Agent 调试
 
+> 格式、字段与限制以 [Skill 参考原文](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/debug-card/references/evidence.md) 为准。本页侧重使用流程。
+
 正则、前端美化、状态更新或生成效果异常时，可以让卡片 Agent 结合实际游玩证据排查。
 
 [![将游玩问题交给卡片 Agent：在酒馆状态展开“遇到显示或生成问题？”点“交给卡片 Agent 调试”，工作台自动填入目标人物卡与游玩记录引用；涉及修改仍需确认。图中尚未发送。](https://raw.githubusercontent.com/wiki/flizzywine/dsh-tavern/images/debug-workbench.jpg)](https://raw.githubusercontent.com/wiki/flizzywine/dsh-tavern/images/debug-workbench.jpg)

@@ -1,8 +1,10 @@
 # DSH Tavern 文档
 
+[产品网站（私人预览）](https://dsh-tavern.quiet-coot-6811.chatgpt.site) · [安装与更新](https://github.com/flizzywine/dsh-tavern#快速开始) · [Skill 参考原文](Skill-参考文档)
+
 作者入口：**[插件开发指南](插件开发指南)**，覆盖故事增强、媒体声音、界面扩展、人物卡创作、数据、任务和发布；独立玩法作为进阶专题。
 
-欢迎来到 DSH Tavern Wiki。这里是项目的正式使用文档，由社区共同维护。登录 GitHub 后可以直接点击 **Edit** 修改文章，或点击 **New page** 补充教程，无需提交文档 PR。
+欢迎来到 DSH Tavern Wiki。这里提供使用教程与任务导航，由社区共同维护。功能介绍见产品网站，安装入口见 README；参数、界面位置和工具契约优先引用 [Skill 参考文件](Skill-参考文档)，不在 Wiki 复制同一份规则。登录 GitHub 后可以直接点击 **Edit** 修改文章，或点击 **New page** 补充教程，无需提交文档 PR。
 
 ## 第一次使用
 
