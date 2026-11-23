@@ -22,6 +22,7 @@
 - [插件](https://github.com/flizzywine/dsh-tavern/wiki/%E6%8F%92%E4%BB%B6)
 - [DSH 人物卡](https://github.com/flizzywine/dsh-tavern/wiki/DSH-%E4%BA%BA%E7%89%A9%E5%8D%A1)
 - [帮助与维护](https://github.com/flizzywine/dsh-tavern/wiki/%E5%B8%AE%E5%8A%A9%E4%B8%8E%E7%BB%B4%E6%8A%A4)
+- [生效机制](https://github.com/flizzywine/dsh-tavern/wiki/%E7%94%9F%E6%95%88%E6%9C%BA%E5%88%B6)
 
 [查看完整功能索引](https://github.com/flizzywine/dsh-tavern/wiki/%E5%8A%9F%E8%83%BD%E7%B4%A2%E5%BC%95)
 
