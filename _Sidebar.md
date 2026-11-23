@@ -131,6 +131,13 @@
 - [ComfyUI](https://github.com/flizzywine/dsh-tavern/wiki/ComfyUI)
 - [SD WebUI / Forge](https://github.com/flizzywine/dsh-tavern/wiki/SD-WebUI-%EF%BC%8F-Forge)
 
+### [生效机制](https://github.com/flizzywine/dsh-tavern/wiki/%E7%94%9F%E6%95%88%E6%9C%BA%E5%88%B6)
+
+- [提示层装配](https://github.com/flizzywine/dsh-tavern/wiki/%E6%8F%90%E7%A4%BA%E5%B1%82%E8%A3%85%E9%85%8D)
+- [世界书通道与注入落点](https://github.com/flizzywine/dsh-tavern/wiki/%E4%B8%96%E7%95%8C%E4%B9%A6%E9%80%9A%E9%81%93%E4%B8%8E%E6%B3%A8%E5%85%A5%E8%90%BD%E7%82%B9)
+- [三个叙事插件](https://github.com/flizzywine/dsh-tavern/wiki/%E4%B8%89%E4%B8%AA%E5%8F%99%E4%BA%8B%E6%8F%92%E4%BB%B6%EF%BC%9A%E5%91%BD%E8%BF%90%E4%B9%8B%E9%AA%B0%E3%80%81%E5%8F%99%E4%BA%8B%E9%98%BB%E5%B0%BC%E5%99%A8%E3%80%81%E5%89%A7%E6%83%85%E7%BD%97%E7%9B%98)
+- [界面字段对照表](https://github.com/flizzywine/dsh-tavern/wiki/%E7%95%8C%E9%9D%A2%E5%AD%97%E6%AE%B5%E5%AF%B9%E7%85%A7%E8%A1%A8)
+
 ### [插件](https://github.com/flizzywine/dsh-tavern/wiki/%E6%8F%92%E4%BB%B6)
 
 - [安装酒馆插件](https://github.com/flizzywine/dsh-tavern/wiki/%E5%AE%89%E8%A3%85%E9%85%92%E9%A6%86%E6%8F%92%E4%BB%B6)
