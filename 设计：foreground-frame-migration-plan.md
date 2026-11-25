@@ -19,7 +19,7 @@ dsh-tavern 保留两条明确隔离的运行路径：
 
 本方案不建立统一酒馆指令总线。前台 Frame、后台任务、Harness 和 Presentation 发生在不同生命周期，不要求共享一种命令格式；隔离只由 Host seam 保证。
 
-酒馆指令的来源范围、原生语义、执行目标和当前支持状态，以 [酒馆指令清单与 Host Adapter 执行计划](https://github.com/flizzywine/dsh-tavern/blob/main/docs/research/tavern-instruction-inventory.md) 为盘点基线。本文只保留改造里程碑所需的摘要，不再凭抽象名称猜测指令范围。
+酒馆指令的来源范围、原生语义、执行目标和当前支持状态，以 [酒馆指令清单与 Host Adapter 执行计划](https://github.com/flizzywine/dsh-tavern/blob/c2fe401c5c480081e65c423b5b29b4c81562aafb/docs/research/tavern-instruction-inventory.md) 为盘点基线。本文只保留改造里程碑所需的摘要，不再凭抽象名称猜测指令范围。
 
 ## 目标设计范围
 

@@ -2,9 +2,9 @@
 
 有任务记录时，可以查看后台 Agent 或候选任务的过程。
 
-[![后台 Agent 工具记录：从顶部子代理菜单打开“酒馆后台 Agent”的轨迹，可按轮查看人物姿势、变量和候选的工具调用。由独立本地模拟服务提供预写内容，工具与界面由实际应用执行；不代表真实模型质量。](https://raw.githubusercontent.com/wiki/flizzywine/dsh-tavern/images/background-trace.jpg)](https://raw.githubusercontent.com/wiki/flizzywine/dsh-tavern/images/background-trace.jpg)
+[![后台 Agent 工具记录：从顶部子代理菜单打开“酒馆后台 Agent”的轨迹，可按轮查看当时版本的后台工具调用。由独立本地模拟服务提供预写内容，工具与界面由实际应用执行；不代表真实模型质量。](https://raw.githubusercontent.com/wiki/flizzywine/dsh-tavern/images/background-trace.jpg)](https://raw.githubusercontent.com/wiki/flizzywine/dsh-tavern/images/background-trace.jpg)
 
-**后台 Agent 工具记录** · 从顶部子代理菜单打开“酒馆后台 Agent”的轨迹，可按轮查看人物姿势、变量和候选的工具调用。由独立本地模拟服务提供预写内容，工具与界面由实际应用执行；不代表真实模型质量。
+**后台 Agent 工具记录** · 从顶部子代理菜单打开“酒馆后台 Agent”的轨迹，可按轮查看当时版本的后台工具调用。由独立本地模拟服务提供预写内容，工具与界面由实际应用执行；不代表真实模型质量。
 
 原创公开样例 · 灯塔小镇（CC0） · 2026-10-10 · DSH 0.1.5-rc.2 / DSH Tavern 2.5.0 · 49ff11b
 

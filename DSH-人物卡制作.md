@@ -113,12 +113,12 @@ node examples/dshcard-hello/build.mjs
 ```json
 "defaults": {
   "preset": { "path": "presets/my-stage.json", "title": "阿芙拉 · 舞台演出" },
-  "settings": { "statusBarPlacement": "sidebar", "backgroundTasks": { "posture": true, "variables": true }, "webSearch": false, "sceneImages": false }
+  "settings": { "statusBarPlacement": "sidebar", "backgroundTasks": { "variables": true }, "webSearch": false, "sceneImages": false }
 }
 ```
 
 - `preset`：指向包里 `presets/` 下的 SillyTavern 预设 JSON；`title` 是它在预设库里显示的名字。导入时放进预设库，内容相同的直接复用，重名时另取名字。
-- `settings`：只认这几项：状态栏位置（`sidebar` 或 `body`）、姿势与变量结算、联网搜索、场景生图。其余字段忽略。模型、API、玩家称呼、长期偏好不由卡决定。
+- `settings`：只认这几项：状态栏位置（`sidebar` 或 `body`）、变量结算、联网搜索、场景生图。其余字段忽略。模型、API、玩家称呼、长期偏好不由卡决定。
 - 舞台不由卡打开：它是玩家的全局开关，「舞台设置 › 基础设置」里「对话气泡」和「舞台模式」都开着时，每一局都有舞台，并标注每句台词的说话人和情绪。旧卡里的 `defaults.stage` 不再读取。
 
 <a id="dshcard-guide--section-7"></a>
@@ -218,5 +218,5 @@ node examples/dshcard-hello/build.mjs
 
 - [开发实例：大肥鱼](https://github.com/flizzywine/dsh-tavern/wiki/DSH-%E4%BA%BA%E7%89%A9%E5%8D%A1%E5%BC%80%E5%8F%91%E5%AE%9E%E4%BE%8B%EF%BC%9A%E5%A4%A7%E8%82%A5%E9%B1%BC)：按动手顺序拆解大肥鱼：卡片结构、卡内插件怎么导演和画舞台、打包与调试。
 - [大肥鱼样板卡](https://github.com/flizzywine/dsh-tavern/releases/tag/dafeiyu-card-v1)：4 个素材包、导演插件、全身立绘舞台、背景音乐、本局配置项，源码在 [examples/dafeiyu-card](https://github.com/flizzywine/dsh-tavern/tree/main/examples/dafeiyu-card)。
-- [格式设计](https://github.com/flizzywine/dsh-tavern/blob/main/docs/design/dsh-card-format.md)：为什么这样设计、存储和安全的细节。
+- [格式设计](设计：dsh-card-format)：为什么这样设计、存储和安全的细节。
 - [插件开发：接口总览](https://github.com/flizzywine/dsh-tavern/wiki/%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%EF%BC%9A%E6%8E%A5%E5%8F%A3%E6%80%BB%E8%A7%88)：每个接口的参数和行为。

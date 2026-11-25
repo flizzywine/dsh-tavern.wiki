@@ -2,12 +2,6 @@
 
 Guide 保存当前游戏持续生效的剧情、写作或数值要求。
 
-[![Guide 与人物姿势：右侧 Guide 持续约束正文、候选和变量结算；下方人物姿势是后台结算结果。由独立本地模拟服务提供预写内容，工具与界面由实际应用执行；不代表真实模型质量。](https://raw.githubusercontent.com/wiki/flizzywine/dsh-tavern/images/guide-posture.jpg)](https://raw.githubusercontent.com/wiki/flizzywine/dsh-tavern/images/guide-posture.jpg)
-
-**Guide 与人物姿势** · 右侧 Guide 持续约束正文、候选和变量结算；下方人物姿势是后台结算结果。由独立本地模拟服务提供预写内容，工具与界面由实际应用执行；不代表真实模型质量。
-
-原创公开样例 · 灯塔小镇（CC0） · 2026-10-10 · DSH 0.1.5-rc.2 / DSH Tavern 2.5.0 · 49ff11b
-
 <a id="b09--section-1"></a>
 
 ## 在哪里

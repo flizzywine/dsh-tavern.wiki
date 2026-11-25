@@ -6,15 +6,15 @@
 
 状态：设计基线，用户已授权创建工作分支推进重构；本文不是全部已实现的说明。物理存储尚未选定，不以引入数据库为前提。
 
-实施进展：已开始阶段 2/3 的独立文件 Adapter 原型，提供当前状态、不可变分页历史和原子小型入口。操作量、耗时、测试及接入前置项见 [第一阶段验证](https://github.com/flizzywine/dsh-tavern/blob/main/docs/verification/conversation-page-store-20260927.md)。尚未迁移生产存档或替换主流程，物理存储仍未定为发布默认。
+实施进展：已开始阶段 2/3 的独立文件 Adapter 原型，提供当前状态、不可变分页历史和原子小型入口。操作量、耗时、测试及接入前置项见 [第一阶段验证](https://github.com/flizzywine/dsh-tavern/blob/997534a5feb9bb5ef6d59b16f82bcf51d7b6cba3/docs/verification/conversation-page-store-20260927.md)。尚未迁移生产存档或替换主流程，物理存储仍未定为发布默认。
 
-第二阶段已增加旧 Chat 到独立状态引用/历史页的无损映射，以及真实 journal 的只读导入与完整导出对照。见 [第二阶段验证](https://github.com/flizzywine/dsh-tavern/blob/main/docs/verification/conversation-migration-20260927.md)。此阶段生成独立副本，不代表已经完成在线迁移、领域写入或生产切换。
+第二阶段已增加旧 Chat 到独立状态引用/历史页的无损映射，以及真实 journal 的只读导入与完整导出对照。见 [第二阶段验证](https://github.com/flizzywine/dsh-tavern/blob/98a880a740c47a42f57a458d629172d606e40fc2/docs/verification/conversation-migration-20260927.md)。此阶段生成独立副本，不代表已经完成在线迁移、领域写入或生产切换。
 
 ## 目标与证据
 
 万轮决定存档体积，不应决定打开最后一页或继续一轮的工作量。普通打开读取当前状态和最近窗口；普通结算处理本轮状态变化，不构造完整 Chat。
 
-现有实测见 [长档前台准备与并发冷读优化](https://github.com/flizzywine/dsh-tavern/blob/main/docs/verification/long-history-header-performance-20260927.md)：67.4 MB 合成万轮存档，较早两轮发送至变量提交约 95–100 秒；最终复测浏览器打开至状态可见 44.395 秒，继续游玩超过 120 秒等待上限。这些数字是特定夹具结果，不是所有人物卡的性能结论。最终 commit 的局部耗时不能代表整轮体验。
+现有实测见 [长档前台准备与并发冷读优化](https://github.com/flizzywine/dsh-tavern/blob/e3f749bb2b6978a46cd534609664dd3caa1b5ebe/docs/verification/long-history-header-performance-20260927.md)：67.4 MB 合成万轮存档，较早两轮发送至变量提交约 95–100 秒；最终复测浏览器打开至状态可见 44.395 秒，继续游玩超过 120 秒等待上限。这些数字是特定夹具结果，不是所有人物卡的性能结论。最终 commit 的局部耗时不能代表整轮体验。
 
 已经确认的结构性开销：
 
@@ -199,13 +199,13 @@ restoreStoryPosition(id, expectedBasis, target)
 
 - 已有不可变分页文件原型：有界尾部读取、写时复制、Head 原子发布和跨进程冲突检测。
 - 已有旧 Chat 的无损影子映射及只读迁移审计；未激活为权威存储。
-- 已新增独立领域事务：正文追加、submission/准备结果持久化、MVU 原子落地、操作回执索引、重复/过期提交保护。见 [领域事务验证](https://github.com/flizzywine/dsh-tavern/blob/main/docs/verification/conversation-state-20260927.md)。
+- 已新增独立领域事务：正文追加、submission/准备结果持久化、MVU 原子落地、操作回执索引、重复/过期提交保护。见 [领域事务验证](https://github.com/flizzywine/dsh-tavern/blob/0707440e812dc49b7718d04e7ba4d94f91593139/docs/verification/conversation-state-20260927.md)。
 - 当前仍处于关键路径接入前的领域层验证。实际首屏、原生 Session、模板/Helper、回滚及迁移激活尚未切换，不能以原型耗时宣布万轮游玩性能完成。
 
 ### 变量层增量化
 
-新领域后端的 world 改为不可变 JSON 树根引用；按路径计算、增量效果回执和原子根发布已实现。具体接口、精确快照同步、旧完整变量兼容与数组删除的成本边界见 [变量增量验证](https://github.com/flizzywine/dsh-tavern/blob/main/docs/verification/variable-delta-20260927.md)。官方脚本执行器与产品 UI 尚未接入该协议，继续保留原行为。
+新领域后端的 world 改为不可变 JSON 树根引用；按路径计算、增量效果回执和原子根发布已实现。具体接口、精确快照同步、旧完整变量兼容与数组删除的成本边界见 [变量增量验证](https://github.com/flizzywine/dsh-tavern/blob/1ced445fb6a32975c5aa052ecb1749e8eb7b6039/docs/verification/variable-delta-20260927.md)。官方脚本执行器与产品 UI 尚未接入该协议，继续保留原行为。
 
 ### 旧档兼容是发布条件
 
-旧档继续可用不依赖于一次性完成所有新任务模型适配。现有 Chat 入口保留旧格式读取，并新增 `legacy-compatible-json-v1` 兼容存储：逐字段保留旧业务模型，以不可变树持久化。转换失败不激活新格式；成功后按持久化标记路由，不能以旧备份静默覆盖新进度。反向恢复须导出迁移后新增的历史版本。实现和启用方式见 [旧档兼容验证](https://github.com/flizzywine/dsh-tavern/blob/main/docs/verification/legacy-save-compatibility-20260927.md)。默认自动转换仍以真实玩法 E2E 为发布门槛。
+旧档继续可用不依赖于一次性完成所有新任务模型适配。现有 Chat 入口保留旧格式读取，并新增 `legacy-compatible-json-v1` 兼容存储：逐字段保留旧业务模型，以不可变树持久化。转换失败不激活新格式；成功后按持久化标记路由，不能以旧备份静默覆盖新进度。反向恢复须导出迁移后新增的历史版本。实现和启用方式见 [旧档兼容验证](https://github.com/flizzywine/dsh-tavern/blob/4d5fa0e7db90a6266108504ed8339e43488040ca/docs/verification/legacy-save-compatibility-20260927.md)。默认自动转换仍以真实玩法 E2E 为发布门槛。

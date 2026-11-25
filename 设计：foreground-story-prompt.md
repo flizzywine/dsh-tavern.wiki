@@ -47,7 +47,7 @@
 
 这是程序写入的示范对话，不是额外调用模型生成的确认回复。写入有顺序和完整性检查，避免重复或残缺种子轨迹。
 
-来源：[session-seed-trajectory.js](https://github.com/flizzywine/dsh-tavern/blob/main/tavern-plugin/lib/domain/session-seed-trajectory.js)。
+来源：[session-seed-trajectory.js](https://github.com/flizzywine/dsh-tavern/blob/d417c10458221a080358e107876c265dee2836ad/tavern-plugin/lib/domain/session-seed-trajectory.js)。
 
 ## 4. 玩家输入是演出指引，不是已经发生的正文
 

@@ -55,7 +55,7 @@
 ],
 "defaults": {
   "preset": { "path": "presets/dafeiyu-stage.json", "title": "大肥鱼 · 舞台演出" },
-  "settings": { "statusBarPlacement": "sidebar", "backgroundTasks": { "posture": true, "variables": true }, "webSearch": false, "sceneImages": false }
+  "settings": { "statusBarPlacement": "sidebar", "backgroundTasks": { "variables": true }, "webSearch": false, "sceneImages": false }
 },
 "packs": [
   { "id": "af7b2c46-40f1-4ea5-984b-5c03108a238d", "title": "中国通用背景", "format": "dsh-asset-pack",

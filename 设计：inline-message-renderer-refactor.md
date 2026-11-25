@@ -3,7 +3,7 @@
 > 本页是开发者设计记录，原在仓库 `docs/design/inline-message-renderer-refactor.md`，2026-10-29 迁到 Wiki。设计记录写于当时，代码可能已经变了，以代码为准。
 
 > 状态：已实施并完成本地验收。
-> 机制依据：[酒馆正则如何把 `【首页】` 变成可交互卡片](https://github.com/flizzywine/dsh-tavern/blob/main/docs/research/sillytavern-regex-rendering-memo.md)。
+> 机制依据：[酒馆正则如何把 `【首页】` 变成可交互卡片](https://github.com/flizzywine/dsh-tavern/blob/723075231a04398159ebba1af33fcce144a13e30/docs/research/sillytavern-regex-rendering-memo.md)。
 
 ## 普通正文原生渲染
 
@@ -133,4 +133,4 @@ renderer 必须保持 text、reasoning、image、streaming、interrupted 和文�
 
 - [正则三层语义备忘](https://github.com/flizzywine/dsh-tavern/wiki/%E8%AE%BE%E8%AE%A1%EF%BC%9Aregex-three-layer)
 - [在 DSH 对话中插入 HTML](https://github.com/flizzywine/dsh-tavern/wiki/%E8%AE%BE%E8%AE%A1%EF%BC%9Ahtml-in-dsh-messages)
-- [dsh-visualize HTML 嵌入机制研究](https://github.com/flizzywine/dsh-tavern/blob/main/docs/research/dsh-visualize-html-embedding.md)
+- [dsh-visualize HTML 嵌入机制研究](https://github.com/flizzywine/dsh-tavern/blob/723075231a04398159ebba1af33fcce144a13e30/docs/research/dsh-visualize-html-embedding.md)

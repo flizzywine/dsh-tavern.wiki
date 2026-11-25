@@ -250,7 +250,7 @@ DSH 通用 Harness
 
 ## 相关文档
 
-- [在混乱中诞生的 LLM 混合程序](https://github.com/flizzywine/dsh-tavern/blob/main/docs/research/lighthouse-card-remote-scripts/llm-hybrid-program.md)
+- [在混乱中诞生的 LLM 混合程序](https://github.com/flizzywine/dsh-tavern/blob/343951475b598032f8f86afc1bdb84995b333cba/docs/research/lighthouse-card-remote-scripts/llm-hybrid-program.md)
 - [DSH 原生人物卡格式备忘](https://github.com/flizzywine/dsh-tavern/wiki/%E8%AE%BE%E8%AE%A1%EF%BC%9Adsh-native-character-card)
 - [DSH 原生预设](https://github.com/flizzywine/dsh-tavern/wiki/%E8%AE%BE%E8%AE%A1%EF%BC%9Anative-preset)
 - [世界书召回](https://github.com/flizzywine/dsh-tavern/wiki/%E8%AE%BE%E8%AE%A1%EF%BC%9Aworldbook-recall)

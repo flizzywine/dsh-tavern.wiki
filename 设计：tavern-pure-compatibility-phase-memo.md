@@ -72,4 +72,4 @@ LLM-Harness 的前台 LLM、后台 LLM、Harness 三层架构仍是长期方向�
 - [酒馆超集兼容层方案](https://github.com/flizzywine/dsh-tavern/wiki/%E8%AE%BE%E8%AE%A1%EF%BC%9Atavern-superset-compatibility-layer)
 - [LLM-Harness 架构总纲](https://github.com/flizzywine/dsh-tavern/wiki/%E8%AE%BE%E8%AE%A1%EF%BC%9Allm-harness-architecture)
 - [酒馆能力在 LLM Harness 中的重新安置](https://github.com/flizzywine/dsh-tavern/wiki/%E8%AE%BE%E8%AE%A1%EF%BC%9Atavern-capabilities-in-llm-harness)
-- [酒馆预设兼容边界备忘](https://github.com/flizzywine/dsh-tavern/blob/main/docs/research/preset-compatibility-boundary-memo.md)
+- [酒馆预设兼容边界备忘](https://github.com/flizzywine/dsh-tavern/blob/0292816f491675bb2595ee3b85dde7c974047d52/docs/research/preset-compatibility-boundary-memo.md)

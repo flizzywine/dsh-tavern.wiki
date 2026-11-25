@@ -14,7 +14,7 @@
 
 ## 借鉴柏宝书的部分
 
-参考版本、源码链接和完整分析见 [台账研究](https://github.com/flizzywine/dsh-tavern/blob/main/docs/research/baibai-book-ledger-2026-09-09.md)。没有引入其运行时、摘要森林、向量库或前台注入机制。
+参考版本、源码链接和完整分析见 [台账研究](https://github.com/flizzywine/dsh-tavern/blob/fdd6e8ec56bc4a4c34fd61185c88aaf8a27bec82/docs/research/baibai-book-ledger-2026-09-09.md)。没有引入其运行时、摘要森林、向量库或前台注入机制。
 
 | 分类 | 沿用的语义与界面 |
 | --- | --- |

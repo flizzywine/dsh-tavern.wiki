@@ -597,4 +597,4 @@ opaque-origin iframe 不能复用父页面已经初始化的 DOM Runtime；强�
 - [编排策略、酒馆脚本运行模块与 Host Adapter](https://github.com/flizzywine/dsh-tavern/wiki/%E8%AE%BE%E8%AE%A1%EF%BC%9Aorchestration-strategies-and-tavern-script-module)
 - [回复展示与状态栏兼容](https://github.com/flizzywine/dsh-tavern/wiki/%E8%AE%BE%E8%AE%A1%EF%BC%9Astatus-bar)
 - [助手正文 HTML 渲染设计](https://github.com/flizzywine/dsh-tavern/wiki/%E8%AE%BE%E8%AE%A1%EF%BC%9Ainline-message-renderer-refactor)
-- [《灯火阑珊》MVU 兼容链路验收](https://github.com/flizzywine/dsh-tavern/blob/main/docs/research/lighthouse-mvu-compatibility-e2e-2026-08-28.md)
+- [《灯火阑珊》MVU 兼容链路验收](https://github.com/flizzywine/dsh-tavern/blob/ba118bb635b7b5aceb96e0d858e9ce920616286b/docs/research/lighthouse-mvu-compatibility-e2e-2026-08-28.md)

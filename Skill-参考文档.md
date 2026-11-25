@@ -6,24 +6,17 @@
 
 [安装与更新](https://github.com/flizzywine/dsh-tavern#快速开始) · [Wiki 首页](Home) · [功能索引](功能索引)
 
-## 素材生图
-
-[对应 Skill](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/asset-generation/SKILL.md)
-
-- [生成目标](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/asset-generation/references/targets.md)
-
-## 素材包
-
-[对应 Skill](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/asset-library/SKILL.md)
-
-- [灯态与触发词](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/asset-library/references/lamps-recall.md)
-- [安装、更新与导出素材包](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/asset-library/references/transfer.md)
-
 ## 人物卡转 MVU
 
 [对应 Skill](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/card-to-mvu/SKILL.md)
 
 - [MVU 卡格式约定](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/card-to-mvu/references/mvu-format.md)
+
+## 新建人物卡
+
+[对应 Skill](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/create-card/SKILL.md)
+
+- [世界书条目的写法](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/create-card/references/worldbook-entries.md)
 
 ## 创建 DSH 人物卡
 
@@ -39,23 +32,35 @@
 - [iframe 高度适配](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/debug-card/references/frame-sizing.md)
 - [修改后在原存档继续玩](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/debug-card/references/live-update.md)
 
-## 素材人物
-
-[对应 Skill](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/figure-assets/SKILL.md)
-
-- [人物字段](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/figure-assets/references/figure-fields.md)
-
-## 配音
-
-[对应 Skill](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/figure-voice/SKILL.md)
-
-- [声音数据](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/figure-voice/references/voice-data.md)
-
 ## 精修人物卡
 
 [对应 Skill](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/polish-card/SKILL.md)
 
 - [审稿标准](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/polish-card/references/review-standards.md)
+
+## 素材库
+
+[对应 Skill](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-assets/SKILL.md)
+
+- [背景与 CG](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-assets/references/backgrounds-cg.md)
+- [人物字段](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-assets/references/figure-fields.md)
+- [给人物配声音](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-assets/references/figure-voice.md)
+- [人物](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-assets/references/figures.md)
+- [生图目标](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-assets/references/generation-targets.md)
+- [应用内生图](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-assets/references/generation.md)
+- [灯态与触发词](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-assets/references/lamps-recall.md)
+- [Live2D 与 Spine](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-assets/references/live2d-spine.md)
+- [音乐、音效、环境音](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-assets/references/music-sound.md)
+- [包与绑定](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-assets/references/packs.md)
+- [皮肤条目](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-assets/references/skins.md)
+- [安装、更新与导出素材包](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-assets/references/transfer.md)
+- [配音后端](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-assets/references/voice-backend.md)
+- [声音克隆](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-assets/references/voice-clone.md)
+- [声音数据](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-assets/references/voice-data.md)
+- [读音词典](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-assets/references/voice-readings.md)
+- [从零开始配音](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-assets/references/voice-start.md)
+- [没有声音时按顺序检查](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-assets/references/voice-troubleshooting.md)
+- [声音变体](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-assets/references/voice-variants.md)
 
 ## 舞台导演
 
@@ -67,8 +72,13 @@
 
 [对应 Skill](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-mods/SKILL.md)
 
-- [第一方模组](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-mods/references/first-party.md)
+- [卡声明的引擎接口](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-mods/references/card-declared.md)
+- [AI检定（骰子）`dsh.dice`](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-mods/references/dice.md)
 - [设置值与变量来源](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-mods/references/mod-config.md)
+- [手机 `dsh.phone`](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-mods/references/phone.md)
+- [数据删除 `dsh.redaction`](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-mods/references/redaction.md)
+- [文字演出 `dsh.textcard`](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-mods/references/textcard.md)
+- [计时器 `dsh.timer`](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-mods/references/timer.md)
 
 ## 舞台设置
 
@@ -80,12 +90,12 @@
 - [开关与皮肤](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-setup/references/settings.md)
 - [常见任务](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-setup/references/tasks.md)
 
-## 状态面板
+## 舞台卡页面
 
 [对应 Skill](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-status-panel/SKILL.md)
 
-- [最小示例](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-status-panel/references/example.md)
-- [面板合同](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-status-panel/references/panel-contract.md)
+- [示例](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-status-panel/references/example.md)
+- [页面合同](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-status-panel/references/panel-contract.md)
 
 ## Tavern 插件
 

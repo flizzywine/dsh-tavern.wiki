@@ -13,6 +13,14 @@
 - [配置第一个文字模型](https://github.com/flizzywine/dsh-tavern/wiki/%E9%85%8D%E7%BD%AE%E7%AC%AC%E4%B8%80%E4%B8%AA%E6%96%87%E5%AD%97%E6%A8%A1%E5%9E%8B)
 - [完成第一次游玩](https://github.com/flizzywine/dsh-tavern/wiki/%E5%AE%8C%E6%88%90%E7%AC%AC%E4%B8%80%E6%AC%A1%E6%B8%B8%E7%8E%A9)
 
+## 近期功能
+
+- [文风联想](文风联想)
+- [查看上下文窗口](查看上下文窗口)
+- [导入 SillyTavern 聊天为剧本](导入-SillyTavern-聊天为剧本)
+- [舞台素材与配音](舞台素材与配音)
+- [迁移长期偏好到全局世界书](迁移长期偏好到全局世界书)
+
 ## 按主题阅读
 
 - [酒馆生态兼容](https://github.com/flizzywine/dsh-tavern/wiki/%E9%85%92%E9%A6%86%E7%94%9F%E6%80%81%E5%85%BC%E5%AE%B9)

@@ -1,5 +1,7 @@
 # 后台任务开关
 
+> 历史设计。当前版本已暂停人物姿势与游玩手账，实际设置见 [本局设置](本局设置)。
+
 > 本页是开发者设计记录，原在仓库 `docs/design/background-task-settings.md`，2026-10-29 迁到 Wiki。设计记录写于当时，代码可能已经变了，以代码为准。
 
 入口：设置 → DSH Tavern → 后台结算。配置保存在 profile 的 tavern-settings.json 的 backgroundTasks 中。

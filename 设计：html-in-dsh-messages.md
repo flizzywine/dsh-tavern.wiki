@@ -51,7 +51,7 @@ iframe 只消费 `displayText` 的临时投影。DSH Session 保存的是 `sessi
 - 原始输出另存为 `sourceText`；
 - iframe 文档、DOM 状态和用户在卡片中的临时操作都不写回 Session。
 
-因此 `【首页】` 可以在 Session 中保持短占位符，而玩家看到正则生成的交互页面。具体来源证据见[酒馆正则渲染备忘](https://github.com/flizzywine/dsh-tavern/blob/main/docs/research/sillytavern-regex-rendering-memo.md)。
+因此 `【首页】` 可以在 Session 中保持短占位符，而玩家看到正则生成的交互页面。具体来源证据见[酒馆正则渲染备忘](https://github.com/flizzywine/dsh-tavern/blob/723075231a04398159ebba1af33fcce144a13e30/docs/research/sillytavern-regex-rendering-memo.md)。
 
 ## 明确不采用
 
