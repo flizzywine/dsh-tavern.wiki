@@ -40,4 +40,4 @@
 
 - [查看正则、脚本和扩展数据](https://github.com/flizzywine/dsh-tavern/wiki/%E6%9F%A5%E7%9C%8B%E6%AD%A3%E5%88%99%E3%80%81%E8%84%9A%E6%9C%AC%E5%92%8C%E6%89%A9%E5%B1%95%E6%95%B0%E6%8D%AE)
 - [把游玩问题交给 Agent 调试](https://github.com/flizzywine/dsh-tavern/wiki/%E6%8A%8A%E6%B8%B8%E7%8E%A9%E9%97%AE%E9%A2%98%E4%BA%A4%E7%BB%99-Agent-%E8%B0%83%E8%AF%95)
-- [酒馆生态兼容总览](https://github.com/flizzywine/dsh-tavern/wiki/%E9%85%92%E9%A6%86%E7%94%9F%E6%80%81%E5%85%BC%E5%AE%B9%E6%80%BB%E8%A7%88)
+- [酒馆生态兼容](酒馆生态兼容)

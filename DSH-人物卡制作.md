@@ -113,24 +113,24 @@ node examples/dshcard-hello/build.mjs
 ```json
 "defaults": {
   "preset": { "path": "presets/my-stage.json", "title": "阿芙拉 · 舞台演出" },
-  "settings": { "statusBarPlacement": "sidebar", "backgroundTasks": { "variables": true }, "webSearch": false, "sceneImages": false }
+  "settings": { "webSearch": false }
 }
 ```
 
 - `preset`：指向包里 `presets/` 下的 SillyTavern 预设 JSON；`title` 是它在预设库里显示的名字。导入时放进预设库，内容相同的直接复用，重名时另取名字。
-- `settings`：只认这几项：状态栏位置（`sidebar` 或 `body`）、变量结算、联网搜索、场景生图。其余字段忽略。模型、API、玩家称呼、长期偏好不由卡决定。
-- 舞台不由卡打开：它是玩家的全局开关，「舞台设置 › 基础设置」里「对话气泡」和「舞台模式」都开着时，每一局都有舞台，并标注每句台词的说话人和情绪。旧卡里的 `defaults.stage` 不再读取。
+- `settings.webSearch` 可以建议新开的游戏开启或关闭联网搜索。玩家在本局设置调整。
+- 卡片可以通过 `data.extensions.dsh_tavern.stage.enabled` 声明舞台。没有本卡声明时跟随玩家设置。旧卡还可用 `defaults.stage: true` 开启。[舞台声明格式](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/create-dsh-card/references/format-and-stage.md)
 
 <a id="dshcard-guide--section-7"></a>
 
 ## 素材的两种放法
 
 - **少量图片**（卡面、几张表情、一两张背景）：放在 `assets/icon/images/` 这类 CCv3 目录，用 `card.json` 的 `data.assets` 引用，就够了。Tavern 自带的舞台和对话头像会用它们。
-- **成套素材**（几十套服装、上百张背景、音乐、音效）：做成素材包，放在 `assets/<包名>/`，在 `dsh.json` 的 `packs` 里登记，由你的卡内插件读取和解读。
+- **成套素材**（几十套服装、上百张背景、音乐、音效）：做成素材包，放在 `assets/<包名>/`，在 `dsh.json` 的 `packs` 里登记，由 Tavern 的素材库导入。内置舞台使用已绑定的舞台素材包。
 
 ```json
 "packs": [
-  { "id": "my-backgrounds", "title": "通用背景", "format": "my-format", "path": "assets/backgrounds/",
+  { "id": "my-backgrounds", "title": "通用背景", "format": "dsh-asset-pack", "path": "assets/backgrounds/",
     "credits": ["assets/backgrounds/credits/CREDITS.md"] }
 ]
 ```
@@ -150,7 +150,7 @@ node examples/dshcard-hello/build.mjs
 - 导入卡时随卡启用，不需要玩家另装；删除卡时一起卸载。
 - 只在这张卡的局里生效：回调只对这张卡的局触发，带别的局的 `gameId` 调接口会被拒绝，浏览器侧注册的界面只在这张卡的局里出现。
 - 在这张卡的局里，插件是这一局的一部分：总是启用。玩家要停用，就在卡片详情里整体停用。
-- Tavern 按插件 `package.json` 的 `name` 识别插件，同名而内容不同的插件同时只能启用一个：撞名时后导入的卡照常导入，但它的插件不会启用。所以插件名按约定写成 `dsh-card-<卡标识>-<插件名>`，例如大肥鱼的 `dsh-card-dafeiyu-galgame`；`dsh.json` 里的 `name` 写成同一个。
+- Tavern 按插件 `package.json` 的 `name` 识别插件，同名而内容不同的插件同时只能启用一个：撞名时后导入的卡照常导入，但它的插件不会启用。所以插件名按约定写成 `dsh-card-<卡标识>-<插件名>`，例如最小示例卡的插件；`dsh.json` 里的 `name` 写成同一个。
 
 一个插件文件夹有三个文件：
 
@@ -158,7 +158,7 @@ node examples/dshcard-hello/build.mjs
 | --- | --- |
 | `package.json` | `name` 是插件名（与 `dsh.json` 里的 `name` 相同），`name`、`version` 必须是非空字符串（如 `"version": "1.0.0"`，不同于 `card.version`），`exports` 指向宿主侧和浏览器侧入口 |
 | `index.mjs` | 宿主侧：在 Tavern 进程里运行，可以读写每轮数据、参与后台结算 |
-| `client.js` | 浏览器侧：画舞台、面板，由页面直接加载，不需要打包 |
+| `client.js` | 浏览器侧：注册卡片界面与面板，由页面直接加载，不需要打包 |
 
 示例卡的 [plugin](https://github.com/flizzywine/dsh-tavern/tree/main/examples/dshcard-hello/plugin) 文件夹可以直接复制改。
 
@@ -169,14 +169,14 @@ node examples/dshcard-hello/build.mjs
 | 每轮按剧情做个判断（换场景、记氛围），不额外调用模型 | 宿主侧 `settlementSection` 告诉结算模型要做什么，`settlementTool` 接收结果 |
 | 把每轮的结果存下来，回退、重新生成时自动对上正文 | `saveTurnData`、`readTurnData` |
 | 浏览器侧读宿主侧的结果 | 宿主侧 `handle`，浏览器侧 `tavernUi.callHost` |
-| 自己画舞台 | 浏览器侧 `tavernUi.registerStageView`；翻页、朗读、全屏由 Tavern 负责 |
+| 给舞台增加整页界面 | [卡片页面](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-status-panel/references/panel-contract.md)，适用于状态、地图等 |
 | 新一轮结束后刷新画面 | 浏览器侧 `tavernUi.watchTurnState` |
 | 播放背景音乐 | 浏览器侧 `tavernUi.playMusic`；玩家的静音开关由 Tavern 管 |
 | 让正文头像跟着情绪换图 | 宿主侧 `castAssetSource` |
 | 在本局设置里加选项 | 宿主侧 `gameSettings`、`getGameSettings`，浏览器侧 `tavernUi.watchGameSettings` |
 | 读卡带的素材包 | `listCardPacks`、`readCardPackFile`，浏览器侧 `tavernUi.getCardPacks` |
 
-后台结算本来每轮都会调用一次模型，插件借这次调用顺带做事，不会多花一次请求；插件在结算里出错时，Tavern 记下错误，照常完成自己的结算。
+MVU 卡的后台变量结算允许插件扩展任务指令和工具。独立任务与背景 Agent 的调用方式见插件开发参考。
 
 ### 安全说明
 
@@ -216,7 +216,7 @@ node examples/dshcard-hello/build.mjs
 
 ## 参考
 
-- [开发实例：大肥鱼](https://github.com/flizzywine/dsh-tavern/wiki/DSH-%E4%BA%BA%E7%89%A9%E5%8D%A1%E5%BC%80%E5%8F%91%E5%AE%9E%E4%BE%8B%EF%BC%9A%E5%A4%A7%E8%82%A5%E9%B1%BC)：按动手顺序拆解大肥鱼：卡片结构、卡内插件怎么导演和画舞台、打包与调试。
+- [开发实例：大肥鱼](https://github.com/flizzywine/dsh-tavern/wiki/DSH-%E4%BA%BA%E7%89%A9%E5%8D%A1%E5%BC%80%E5%8F%91%E5%AE%9E%E4%BE%8B%EF%BC%9A%E5%A4%A7%E8%82%A5%E9%B1%BC)：看内置舞台如何使用随卡素材，以及怎样打包。
 - [大肥鱼样板卡](https://github.com/flizzywine/dsh-tavern/releases/tag/dafeiyu-card-v1)：4 个素材包、导演插件、全身立绘舞台、背景音乐、本局配置项，源码在 [examples/dafeiyu-card](https://github.com/flizzywine/dsh-tavern/tree/main/examples/dafeiyu-card)。
 - [格式设计](设计：dsh-card-format)：为什么这样设计、存储和安全的细节。
 - [插件开发：接口总览](https://github.com/flizzywine/dsh-tavern/wiki/%E6%8F%92%E4%BB%B6%E5%BC%80%E5%8F%91%EF%BC%9A%E6%8E%A5%E5%8F%A3%E6%80%BB%E8%A7%88)：每个接口的参数和行为。

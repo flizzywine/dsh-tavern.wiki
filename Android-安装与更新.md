@@ -14,7 +14,7 @@
 
 旧版运行在 APK 自带的 Ubuntu 与 proot 中，面向 Android 11+ 的 ARM64 设备。已有旧版数据时，可以继续用原应用导出人物卡和存档。旧版使用自己的包名和签名，迁移到原生版时需要另行安装与导入。
 
-[旧版 APK 下载](https://github.com/flizzywine/dsh-tavern/releases/download/v3.3/dsh-tavern-android-release.apk) · [从旧酒馆继承数据](从旧酒馆继承数据（测试版）)
+[旧版 APK 下载](https://github.com/flizzywine/dsh-tavern/releases/download/v3.3/dsh-tavern-android-release.apk) · [导出和导入存档](导出故事与存档)
 
 ## Termux（在手机里跑命令行版）
 

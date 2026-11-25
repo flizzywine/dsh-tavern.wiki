@@ -32,7 +32,9 @@ Google Gemini（官方）是可选的生图渠道，只需配置自己实际使�
 
 ## 注意事项
 
-只用于 Google 官方接口。 渠道入口存在不代表这里已逐家实测。
+Google Gemini 原生渠道使用 Gemini 原生接口。采用 `chat/completions` 的生图中转服务时，在「生图后端 → 在线服务」选择「Banana / Gemini 聊天兼容中转」，或选择「自定义兼容渠道」并将 API 协议设为「Gemini Chat」。按服务商说明填写 API 根地址、模型与鉴权，再检查连接。
+
+[内置配图插件的渠道说明](https://github.com/flizzywine/dsh-tavern/blob/main/tavern-plugin/packages/dsh-tavern-image-bundled/README.md)
 
 <a id="g02--section-5"></a>
 

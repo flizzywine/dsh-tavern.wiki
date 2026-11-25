@@ -33,5 +33,5 @@ Guide 针对本局，不是跨局长期偏好；修改它不会自动改写已�
 ## 相关说明
 
 - [自由输入行动与对白](https://github.com/flizzywine/dsh-tavern/wiki/%E8%87%AA%E7%94%B1%E8%BE%93%E5%85%A5%E8%A1%8C%E5%8A%A8%E4%B8%8E%E5%AF%B9%E7%99%BD)
-- [在右侧栏启用长期偏好](https://github.com/flizzywine/dsh-tavern/wiki/%E5%9C%A8%E5%8F%B3%E4%BE%A7%E6%A0%8F%E5%90%AF%E7%94%A8%E9%95%BF%E6%9C%9F%E5%81%8F%E5%A5%BD)
+- [长期偏好迁移与旧设置](迁移长期偏好到全局世界书)
 - [谨慎使用外部预设](https://github.com/flizzywine/dsh-tavern/wiki/%E8%B0%A8%E6%85%8E%E4%BD%BF%E7%94%A8%E5%A4%96%E9%83%A8%E9%A2%84%E8%AE%BE)

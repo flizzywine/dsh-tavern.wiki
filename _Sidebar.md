@@ -13,7 +13,6 @@
 
 ### [酒馆生态兼容](https://github.com/flizzywine/dsh-tavern/wiki/%E9%85%92%E9%A6%86%E7%94%9F%E6%80%81%E5%85%BC%E5%AE%B9)
 
-- [酒馆生态兼容总览](https://github.com/flizzywine/dsh-tavern/wiki/%E9%85%92%E9%A6%86%E7%94%9F%E6%80%81%E5%85%BC%E5%AE%B9%E6%80%BB%E8%A7%88)
 - [导入与导出人物卡](https://github.com/flizzywine/dsh-tavern/wiki/%E5%AF%BC%E5%85%A5%E4%B8%8E%E5%AF%BC%E5%87%BA%E4%BA%BA%E7%89%A9%E5%8D%A1)
 - [独立世界书与卡内世界书](https://github.com/flizzywine/dsh-tavern/wiki/%E7%8B%AC%E7%AB%8B%E4%B8%96%E7%95%8C%E4%B9%A6%E4%B8%8E%E5%8D%A1%E5%86%85%E4%B8%96%E7%95%8C%E4%B9%A6)
 - [导入、导出与整理预设](https://github.com/flizzywine/dsh-tavern/wiki/%E5%AF%BC%E5%85%A5%E3%80%81%E5%AF%BC%E5%87%BA%E4%B8%8E%E6%95%B4%E7%90%86%E9%A2%84%E8%AE%BE)
@@ -86,11 +85,7 @@
 - [导入、导出与整理预设](https://github.com/flizzywine/dsh-tavern/wiki/%E5%AF%BC%E5%85%A5%E3%80%81%E5%AF%BC%E5%87%BA%E4%B8%8E%E6%95%B4%E7%90%86%E9%A2%84%E8%AE%BE)
 - [编辑预设提示词与条目开关](https://github.com/flizzywine/dsh-tavern/wiki/%E7%BC%96%E8%BE%91%E9%A2%84%E8%AE%BE%E6%8F%90%E7%A4%BA%E8%AF%8D%E4%B8%8E%E6%9D%A1%E7%9B%AE%E5%BC%80%E5%85%B3)
 - [编辑预设正则](https://github.com/flizzywine/dsh-tavern/wiki/%E7%BC%96%E8%BE%91%E9%A2%84%E8%AE%BE%E6%AD%A3%E5%88%99)
-- [通过访谈建立长期偏好](https://github.com/flizzywine/dsh-tavern/wiki/%E9%80%9A%E8%BF%87%E8%AE%BF%E8%B0%88%E5%BB%BA%E7%AB%8B%E9%95%BF%E6%9C%9F%E5%81%8F%E5%A5%BD)
 - [迁移长期偏好到全局世界书](迁移长期偏好到全局世界书)
-- [查看与确认生效文本](https://github.com/flizzywine/dsh-tavern/wiki/%E6%9F%A5%E7%9C%8B%E4%B8%8E%E7%A1%AE%E8%AE%A4%E7%94%9F%E6%95%88%E6%96%87%E6%9C%AC)
-- [修改长期偏好与继续访谈](https://github.com/flizzywine/dsh-tavern/wiki/%E4%BF%AE%E6%94%B9%E9%95%BF%E6%9C%9F%E5%81%8F%E5%A5%BD%E4%B8%8E%E7%BB%A7%E7%BB%AD%E8%AE%BF%E8%B0%88)
-- [在右侧栏启用长期偏好](https://github.com/flizzywine/dsh-tavern/wiki/%E5%9C%A8%E5%8F%B3%E4%BE%A7%E6%A0%8F%E5%90%AF%E7%94%A8%E9%95%BF%E6%9C%9F%E5%81%8F%E5%A5%BD)
 - [创建写作 Skill](https://github.com/flizzywine/dsh-tavern/wiki/%E5%88%9B%E5%BB%BA%E5%86%99%E4%BD%9C-Skill)
 - [创建并保存可复用 Skill](https://github.com/flizzywine/dsh-tavern/wiki/%E5%88%9B%E5%BB%BA%E5%B9%B6%E4%BF%9D%E5%AD%98%E5%8F%AF%E5%A4%8D%E7%94%A8-Skill)
 - [查看与定制内置系统提示词](https://github.com/flizzywine/dsh-tavern/wiki/%E6%9F%A5%E7%9C%8B%E4%B8%8E%E5%AE%9A%E5%88%B6%E5%86%85%E7%BD%AE%E7%B3%BB%E7%BB%9F%E6%8F%90%E7%A4%BA%E8%AF%8D)
@@ -98,10 +93,6 @@
 
 ### [高级功能](https://github.com/flizzywine/dsh-tavern/wiki/%E9%AB%98%E7%BA%A7%E5%8A%9F%E8%83%BD)
 
-- [通过访谈建立长期偏好](https://github.com/flizzywine/dsh-tavern/wiki/%E9%80%9A%E8%BF%87%E8%AE%BF%E8%B0%88%E5%BB%BA%E7%AB%8B%E9%95%BF%E6%9C%9F%E5%81%8F%E5%A5%BD)
-- [查看与确认生效文本](https://github.com/flizzywine/dsh-tavern/wiki/%E6%9F%A5%E7%9C%8B%E4%B8%8E%E7%A1%AE%E8%AE%A4%E7%94%9F%E6%95%88%E6%96%87%E6%9C%AC)
-- [修改长期偏好与继续访谈](https://github.com/flizzywine/dsh-tavern/wiki/%E4%BF%AE%E6%94%B9%E9%95%BF%E6%9C%9F%E5%81%8F%E5%A5%BD%E4%B8%8E%E7%BB%A7%E7%BB%AD%E8%AE%BF%E8%B0%88)
-- [在右侧栏启用长期偏好](https://github.com/flizzywine/dsh-tavern/wiki/%E5%9C%A8%E5%8F%B3%E4%BE%A7%E6%A0%8F%E5%90%AF%E7%94%A8%E9%95%BF%E6%9C%9F%E5%81%8F%E5%A5%BD)
 - [按需找回历史细节](https://github.com/flizzywine/dsh-tavern/wiki/%E6%8C%89%E9%9C%80%E6%89%BE%E5%9B%9E%E5%8E%86%E5%8F%B2%E7%BB%86%E8%8A%82)
 - [压缩长对话上下文](https://github.com/flizzywine/dsh-tavern/wiki/%E5%8E%8B%E7%BC%A9%E9%95%BF%E5%AF%B9%E8%AF%9D%E4%B8%8A%E4%B8%8B%E6%96%87)
 - [世界书自动补充背景](https://github.com/flizzywine/dsh-tavern/wiki/%E4%B8%96%E7%95%8C%E4%B9%A6%E8%87%AA%E5%8A%A8%E8%A1%A5%E5%85%85%E8%83%8C%E6%99%AF)
@@ -127,7 +118,6 @@
 - [检查连接与选择模型](https://github.com/flizzywine/dsh-tavern/wiki/%E6%A3%80%E6%9F%A5%E8%BF%9E%E6%8E%A5%E4%B8%8E%E9%80%89%E6%8B%A9%E6%A8%A1%E5%9E%8B)
 - [OpenAI Images 与同协议服务](https://github.com/flizzywine/dsh-tavern/wiki/OpenAI-Images-%E4%B8%8E%E5%90%8C%E5%8D%8F%E8%AE%AE%E6%9C%8D%E5%8A%A1)
 - [Google Gemini（官方）](https://github.com/flizzywine/dsh-tavern/wiki/Google-Gemini%EF%BC%88%E5%AE%98%E6%96%B9%EF%BC%89)
-- [Gemini 聊天兼容接口（已停止提供）](https://github.com/flizzywine/dsh-tavern/wiki/Gemini-%E8%81%8A%E5%A4%A9%E5%85%BC%E5%AE%B9%E6%8E%A5%E5%8F%A3%EF%BC%88%E5%B7%B2%E5%81%9C%E6%AD%A2%E6%8F%90%E4%BE%9B%EF%BC%89)
 - [Grok](https://github.com/flizzywine/dsh-tavern/wiki/Grok)
 - [Seedream](https://github.com/flizzywine/dsh-tavern/wiki/Seedream)
 - [Qwen-Image](https://github.com/flizzywine/dsh-tavern/wiki/Qwen-Image)
@@ -175,7 +165,6 @@
 - [常见问题与支持范围](https://github.com/flizzywine/dsh-tavern/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E4%B8%8E%E6%94%AF%E6%8C%81%E8%8C%83%E5%9B%B4)
 - [安装、更新与数据备份](https://github.com/flizzywine/dsh-tavern/wiki/%E5%AE%89%E8%A3%85%E3%80%81%E6%9B%B4%E6%96%B0%E4%B8%8E%E6%95%B0%E6%8D%AE%E5%A4%87%E4%BB%BD)
 - [Android 安装与更新](https://github.com/flizzywine/dsh-tavern/wiki/Android-%E5%AE%89%E8%A3%85%E4%B8%8E%E6%9B%B4%E6%96%B0)
-- [从旧酒馆继承数据（测试版）](https://github.com/flizzywine/dsh-tavern/wiki/%E4%BB%8E%E6%97%A7%E9%85%92%E9%A6%86%E7%BB%A7%E6%89%BF%E6%95%B0%E6%8D%AE%EF%BC%88%E6%B5%8B%E8%AF%95%E7%89%88%EF%BC%89)
 
 
 ### 插件开发：全局指南
