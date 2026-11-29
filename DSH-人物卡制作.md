@@ -10,6 +10,7 @@
 | `card.json` | 人物卡。新卡使用 Character Card V3 |
 | `dsh.json` | 包清单，`format: "dshcard"`、`formatVersion: 1` |
 | `assets/` | 可选的卡面、表情或舞台素材包 |
+| `assets/x_dsh_text/` | 可选的剧本与专属文风小说，通过 `dsh.json.textAssets` 声明 |
 | `presets/` | 可选的 SillyTavern JSON 预设 |
 | `plugins/<名称>/` | 可选的随卡插件 |
 
@@ -31,9 +32,9 @@
 1. 在 `card.json` 的 `data.assets` 引用包内图片。封面使用 `type: "icon"`、`name: "main"`，URI 形如 `embeded://assets/icon/images/main.webp`。
 2. 成套立绘、背景、音乐与音效用舞台素材包，在 `dsh.json` 的 `packs` 登记，并在卡片绑定对应包。保留素材的许可与署名。
 3. 需要内置舞台时，在 `data.extensions.dsh_tavern.stage` 声明 `enabled: true`。需要推荐预设时，用 `defaults.preset` 指向 `presets/` 下的 JSON。
-4. 从人物卡库导出完整包。大卡可勾选「压缩素材」。重新导入检查封面、开局、素材与配音。
+4. 在人物卡详情按需绑定剧本或专属文风小说，再从人物卡库导出完整包。大卡可勾选「压缩素材」。重新导入时检查封面、开局、素材、配音与随卡文本绑定。
 
-[格式与舞台声明](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/create-dsh-card/references/format-and-stage.md) · [舞台素材与配音](舞台素材与配音) · [导出与密码保护](导入与导出人物卡)
+[格式与舞台声明](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/create-dsh-card/references/format-and-stage.md) · [舞台素材与配音](舞台素材与配音) · [文风参考](文风参考) · [导出与密码保护](导入与导出人物卡)
 
 <a id="dshcard-guide--section-8"></a>
 <a id="dshcard-guide--section-9"></a>
