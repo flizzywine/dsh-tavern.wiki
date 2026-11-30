@@ -43,7 +43,9 @@
 
 在 `dsh.json` 的 `plugins` 声明包名、路径和用途。插件 `package.json` 要有唯一的 `name`、`version` 和入口，名称须和卡包清单一致。卡内插件是本机运行代码，随卡导入时检查来源。
 
-[插件打包与更新](插件开发：人物卡打包与更新) · [卡片页面接口](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-status-panel/references/panel-contract.md)
+随卡插件提供玩法（桌游、多人对局）时，可以在 `data.extensions.dsh_tavern.gameMode` 写上玩法的键（`插件名:玩法名`）：新开一局就直接开这个玩法，不先显示大厅，舞台开着时在舞台上开局。不写就和以前一样先看大厅。
+
+[插件打包与更新](插件开发：人物卡打包与更新) · [新游戏直接开玩法](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/create-dsh-card/references/format-and-stage.md#新游戏直接开玩法) · [卡片页面接口](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage-status-panel/references/panel-contract.md)
 
 <a id="dshcard-guide--section-10"></a>
 <a id="dshcard-guide--section-11"></a>
