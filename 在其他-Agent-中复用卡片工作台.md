@@ -38,7 +38,26 @@ dsh-tavern card workspace init ~/tavern-cards
 
 ## 一句话让 Agent 自动配置
 
-如果你已在 AGY、Codex 或 Claude Code 中启用了 `flizzywine/dsh-tavern` 插件（内置 `dsh-card-workbench-setup` 引导 Skill），以后在任意会话里直接对 Agent 说：
+`flizzywine/dsh-tavern` 插件内置了极轻量的 `dsh-card-workbench-setup` 引导 Skill（本身不启动全局 MCP，也不挂载人物卡工具）。装好插件后，就能在任意会话里一句话让 Agent 帮你初始化卡片工作区。
+
+### 安装 `flizzywine/dsh-tavern` 插件
+
+- **AGY**：
+  ```sh
+  agy plugin install https://github.com/flizzywine/dsh-tavern
+  ```
+  或在 AGY 插件设置中添加 `flizzywine/dsh-tavern` 市场并启用 `dsh-tavern` 插件（也可以从本地克隆目录安装：`agy plugin install <仓库路径>/plugins/dsh-tavern`）。
+- **Codex**：
+  在 Codex 插件市场中添加 `flizzywine/dsh-tavern`（清单位于 `.agents/plugins/marketplace.json`），然后启用 `dsh-tavern@dsh-tavern`。
+- **Claude Code**：
+  ```sh
+  claude plugin marketplace add flizzywine/dsh-tavern
+  claude plugin install dsh-tavern@dsh-tavern
+  ```
+
+### 一句话触发
+
+启用插件后，在任意会话里直接对 Agent 说：
 
 > “帮我在 `~/tavern-cards` 初始化 DSH 卡片工作台”
 
