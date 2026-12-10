@@ -1,0 +1,76 @@
+# 在其他 Agent 中复用卡片工作台
+
+无需复制 Skill 或重写工具，只需维护 DSH Tavern 这一套卡片工作台能力，就能通过本地 stdio MCP 和目录级配置，在 AGY、Codex 等外部 Agent 中**按需挂载**人物卡 Skill 与全部 `tavern_*` 工具——只在指定的卡片目录生效，不污染其他代码仓库。
+
+## 前置条件
+
+确认本机已安装支持 `card` 子命令的 `dsh-tavern`：
+
+```sh
+dsh-tavern card --help
+```
+
+- 尚未安装时，先按 [安装与启动](安装与启动) 完成安装或运行 `dsh-tavern update` 更新到最新版本。
+- 如果直接从源码仓库开发调试，把下文中的 `dsh-tavern` 换成 `node <仓库路径>/bin/dsh-tavern.mjs` 即可。
+
+## 快速开始（按目录隔离挂载）
+
+1. 建一个专门用来做人物卡或改卡的目录，运行一次初始化：
+
+```sh
+mkdir -p ~/tavern-cards
+dsh-tavern card workspace init ~/tavern-cards
+```
+
+2. 用 **AGY** 或 **Codex** 打开 `~/tavern-cards` 并新开会话，卡片工作台 Skill 和 17 个 `tavern_*` 工具会自动挂载。
+3. 切回其他代码仓库时，这些 Skill 和 MCP 进程不会加载，不占上下文。
+
+### 初始化会生成什么
+
+| 路径 | 作用 |
+| --- | --- |
+| `.agents/plugins/dsh-card-workbench/plugin.json` | AGY 项目级插件声明 |
+| `.agents/plugins/dsh-card-workbench/mcp_config.json` | AGY 本地 stdio MCP 配置（指向 `dsh-tavern card mcp`） |
+| `.agents/skills` | 指向 DSH Tavern `presets/tavern/skills` 的软链接，AGY 与 Codex 共用同一份 Skill，零复制（无法建软链接时自动回退为 `.agents/skills.json`） |
+| `.codex/config.toml` | Codex 项目级 `[mcp_servers.dsh-card-workbench]` 配置（已有文件时安全追加，不覆盖原有配置） |
+
+> 默认不传 `--data-dir` 时，MCP 直接读写你本机的 DSH Tavern 数据目录：在 AGY / Codex 中新建或修改的人物卡，回到 DSH Tavern 游玩区立即可用。
+
+## 一句话让 Agent 自动配置
+
+如果你已在 AGY、Codex 或 Claude Code 中启用了 `flizzywine/dsh-tavern` 插件（内置 `dsh-card-workbench-setup` 引导 Skill），以后在任意会话里直接对 Agent 说：
+
+> “帮我在 `~/tavern-cards` 初始化 DSH 卡片工作台”
+
+Agent 会自动运行 `dsh-tavern card workspace init` 完成配置，并提示你在目标目录新开会话即可生效。
+
+## 常用选项与手动接入其他 MCP 客户端
+
+- **使用独立数据目录**（做实验或隔离卡库，不动默认酒馆数据）：
+  ```sh
+  dsh-tavern card workspace init ~/card-sandbox --data-dir ~/card-sandbox/data
+  ```
+- **刷新配置**（重装或更换 `dsh-tavern` 安装路径后）：
+  ```sh
+  dsh-tavern card workspace init ~/tavern-cards --force
+  ```
+- **手动接入其他支持 stdio MCP 的客户端**：
+  直接配置启动命令为：
+  ```sh
+  dsh-tavern card mcp [--data-dir <目录>] [--card <cards/...>]
+  ```
+  其中 `--card` 可选，用于启动时默认绑定某张人物卡。
+
+## 可用工具概览
+
+`dsh-tavern card mcp` 直接复用 DSH Tavern 卡片工作台的同一套工具实现，不需要先启动酒馆 Web 服务：
+
+- **资源导航**：`tavern_list_resources`（列出人物卡 / 世界书 / 预设，切换当前默认人物卡）
+- **人物卡读写与校验**：`tavern_read_card`、`tavern_update_card`、`tavern_replace_card_text`、`tavern_copy_card`、`tavern_validate_card`、`tavern_set_card_cover`
+- **世界书与预设**：`tavern_lorebook`、`tavern_preset`
+- **MVU 与迁移审计**：`tavern_mvu_overview`、`tavern_apply_mvu`、`tavern_audit_card`、`tavern_pack_dshcard`
+- **记忆与 Skill**：`tavern_memory`、`tavern_read_skill_reference`、`tavern_read_skill`、`tavern_save_skill`
+
+---
+
+[卡片工作台](卡片模式) · [Skill 参考文档](Skill-参考文档) · [安装与启动](安装与启动) · [功能索引](功能索引#user-content-index--cards)
