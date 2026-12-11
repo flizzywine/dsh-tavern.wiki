@@ -40,7 +40,9 @@ dsh-tavern card workspace init ~/tavern-cards
 
 `flizzywine/dsh-tavern` 插件内置了极轻量的 `dsh-card-workbench-setup` 引导 Skill（本身不启动全局 MCP，也不挂载人物卡工具）。装好插件后，就能在任意会话里一句话让 Agent 帮你初始化卡片工作区。
 
-### 安装 `flizzywine/dsh-tavern` 插件
+### 安装 `flizzywine/dsh-tavern` 插件（Agent skills / plugin marketplace）
+
+仓库提供面向编码 Agent 的 skills 插件（涵盖 CLI、Tavern 插件与舞台模组、贡献流程，以及卡片工作台初始化），清单以通用的 [`.agents/plugins/marketplace.json`](https://github.com/flizzywine/dsh-tavern/blob/main/.agents/plugins/marketplace.json) 为准，插件本体位于 [`plugins/dsh-tavern/`](https://github.com/flizzywine/dsh-tavern/tree/main/plugins/dsh-tavern)。
 
 - **AGY**：
   ```sh
@@ -48,7 +50,7 @@ dsh-tavern card workspace init ~/tavern-cards
   ```
   或在 AGY 插件设置中添加 `flizzywine/dsh-tavern` 市场并启用 `dsh-tavern` 插件（也可以从本地克隆目录安装：`agy plugin install <仓库路径>/plugins/dsh-tavern`）。
 - **Codex**：
-  在 Codex 插件市场中添加 `flizzywine/dsh-tavern`（清单位于 `.agents/plugins/marketplace.json`），然后启用 `dsh-tavern@dsh-tavern`。
+  在 Codex 插件市场中添加 `flizzywine/dsh-tavern`（条目见 `.agents/plugins/marketplace.json`），然后启用 `dsh-tavern@dsh-tavern`。
 - **Claude Code**：
   ```sh
   claude plugin marketplace add flizzywine/dsh-tavern
