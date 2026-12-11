@@ -186,6 +186,55 @@ dsh-tavern play trace <sessionId> --agent <nativeSessionId> --raw-events --json
 - `background.requests[]`：后台模型请求记录。
 - `background.worldBookRecall`：世界书召回日志。
 
+### 9. 按配置文件一键执行自动化测试（`dsh-tavern play run`）
+
+支持直接指定 YAML / JSON 配置文件（或含 `scenario.yaml` 的目录），**完全兼容 `testsets/` 中的 `scenario.yaml` 格式**，并扩展支持 `config`、`regen`、`rollback`、`trace` 步骤：
+
+```bash
+# 仅检查配置语法与人物卡是否存在（不调用模型）
+dsh-tavern play run testsets/examples/avra.yaml --check
+
+# 执行完整测试并保存含前后台轨迹的 JSON 报告
+dsh-tavern play run testsets/examples/avra.yaml --out report.json --json
+
+# 用 CLI 参数临时覆盖配置里的模型或思考强度（适合多模型回归对比）
+dsh-tavern play run my-case.yaml --model deepseek-official/deepseek-flash --reasoning high --json
+```
+
+配置文件示例（`scenario.yaml`）：
+
+```yaml
+name: 林微两轮回归与重生成测试
+model:
+  provider: deepseek-official
+  model: deepseek-flash
+  reasoningEffort: low
+timeoutMs: 180000
+waitBg: true
+steps:
+  - action: play
+    sourceCard: 一间屋子-林微.json
+    expect:
+      state:
+        - path: mode
+          equals: story
+  - action: say
+    input: 我走过去看看你的草稿，夸一句线条很灵动。
+    expect:
+      minChars: 20
+      state:
+        - path: settleStatus
+          equals: done
+  - action: config
+    model:
+      reasoningEffort: high
+  - action: regen
+    guidance: 简短轻松一点，三句话以内
+    expect:
+      minChars: 10
+      hasForegroundError: false
+```
+
 ## 端到端自动化脚本示例
 
 ```bash
