@@ -213,6 +213,13 @@ model:
   model: deepseek-flash
   reasoningEffort: low
 preset: "[主预设] V14.5 狐神抚 · 毓忻.json"   # 可选：按文件名/名称/路径指定，沿用用户已有开关；写 none 禁用
+styleReference: 媚隐仙宗.txt                    # 可选：按剧本文件名指定文风参考（仅本局生效，可用 play scripts 查询）
+polish:                                        # 可选：每轮自动精修，并在 HTML 报告中展示本轮精修对比 diff
+  enabled: true
+  model:
+    provider: deepseek-official
+    model: deepseek-flash
+    reasoningEffort: high
 systemAppendFile: ./system-append.md           # 可选：按文件名读取 system附加指令（仅本局生效，不改全局设置）
 timeoutMs: 180000
 waitBg: true
