@@ -194,8 +194,11 @@ dsh-tavern play trace <sessionId> --agent <nativeSessionId> --raw-events --json
 # 仅检查配置语法与人物卡是否存在（不调用模型）
 dsh-tavern play run testsets/examples/avra.yaml --check
 
-# 执行完整测试并保存含前后台轨迹的 JSON 报告
-dsh-tavern play run testsets/examples/avra.yaml --out report.json --json
+# 执行完整测试（一局测试默认自动产出一份简洁可读的 HTML 报告）
+dsh-tavern play run testsets/examples/avra.yaml
+
+# 指定 HTML 报告路径，或额外导出 JSON 数据
+dsh-tavern play run testsets/examples/avra.yaml --html ./avra-report.html --out ./avra-report.json
 
 # 用 CLI 参数临时覆盖配置里的模型或思考强度（适合多模型回归对比）
 dsh-tavern play run my-case.yaml --model deepseek-official/deepseek-flash --reasoning high --json
