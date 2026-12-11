@@ -55,7 +55,7 @@ dsh-tavern play run my-case.yaml \
   --model deepseek-official/deepseek-flash \
   --reasoning high \
   --preset "主预设.json" \
-  --style-reference "母欲的衍生" \
+  --style-reference "秋雨书屋" \
   --style-reference-injection after \
   --polish \
   --polish-model deepseek-official/deepseek-flash \
@@ -79,7 +79,7 @@ backgroundModel:                  # 可选：覆盖本局后台模型；写 null
 preset: 第一人称预设.json          # 可选：按文件名 / 预设名 / 完整路径匹配，沿用用户已有条目开关；写 none 禁用
 
 # 文风参考（styleReference 与 styleReferenceFile 同层互斥，二选一）：
-styleReference: 母欲的衍生         # 可选：库内资源（完整路径 / 文件名 / 无扩展名书名），按轮召回选段；写 none 禁用
+styleReference: 秋雨书屋         # 可选：库内资源（完整路径 / 文件名 / 无扩展名书名），按轮召回选段；写 none 禁用
 # styleReferenceFile: style.txt   # 可选：本地文风样本文件，整段注入；写 none 禁用
 styleReferenceInjection: after    # 可选：注入位置 after（默认，与正式功能一致）/ before / last
 
@@ -155,7 +155,7 @@ steps:
 ### 文风参考规则（`styleReference` / `styleReferenceFile` / `styleReferenceInjection`）
 
 - **`styleReference`（库内资源按轮召回）**：与酒馆界面选书完全等价，按轮召回相关段落而非整本注入。
-  - 支持三种写法：完整路径（`materials/母欲的衍生.txt`）、文件名（`母欲的衍生.txt`）、无扩展名书名（`母欲的衍生`）。
+  - 支持三种写法：完整路径（`materials/秋雨书屋.txt`）、文件名（`秋雨书屋.txt`）、无扩展名书名（`秋雨书屋`）。
   - 查找优先级：含 `/` 时按路径精确匹配；否则优先在 `materials/` 中匹配，未命中再查 `scripts/`。
   - 缺项或存在同名歧义（例如同时存在 `.txt` 和 `.md`）时，会在 `--check` 阶段直接报错并列出候选列表。
   - 传 `none` / `off` 可显式禁用文风参考。
@@ -164,7 +164,7 @@ steps:
   - 传 `none` / `off` 可禁用。
 - **冲突与跨层覆盖**：
   - **同层互斥**：在 CLI 参数、YAML 顶层或同一个步骤中同时指定 `styleReference` 与 `styleReferenceFile` 会直接报错。
-  - **跨层覆盖**：CLI 参数覆盖 YAML 顶层配置；步骤级配置覆盖顶层配置（例如 YAML 顶层写了 `styleReferenceFile`，运行时加 `--style-reference "母欲的衍生"` 会干净切换为库内召回，不会报错）。
+  - **跨层覆盖**：CLI 参数覆盖 YAML 顶层配置；步骤级配置覆盖顶层配置（例如 YAML 顶层写了 `styleReferenceFile`，运行时加 `--style-reference "秋雨书屋"` 会干净切换为库内召回，不会报错）。
 - **`styleReferenceInjection`**：控制会话级文风参考注入位置，支持 `after`（默认，与正式功能一致）、`before`、`last`。
 
 ### 精修配置与 HTML 对比报告（`polish`）
@@ -247,7 +247,7 @@ dsh-tavern play new \
   --bg-reasoning low \
   --opening <openingId> \
   --preset "主预设.json" \
-  --style-reference "母欲的衍生" \
+  --style-reference "秋雨书屋" \
   --polish-model deepseek-official/deepseek-flash \
   --polish-reasoning high \
   --system-append-file ./append.md \
@@ -283,7 +283,7 @@ dsh-tavern play config <sessionId> \
   --reasoning off \
   --bg-default \
   --preset none \
-  --style-reference "母欲的衍生" \
+  --style-reference "秋雨书屋" \
   --json
 ```
 
@@ -404,7 +404,7 @@ SID=$(dsh-tavern play new \
   --card "旅店.json" \
   --model deepseek-official/deepseek-flash \
   --reasoning medium \
-  --style-reference "母欲的衍生" \
+  --style-reference "秋雨书屋" \
   --json | jq -r '.sessionId')
 
 echo "Session: $SID"
