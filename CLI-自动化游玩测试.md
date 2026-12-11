@@ -127,7 +127,42 @@ dsh-tavern play status <sessionId> --json
 dsh-tavern play cancel <sessionId> --json
 ```
 
-### 6. 读取前台轨迹与后台轨迹（`trace`）
+### 6. 回退轮次（`rollback`）与列出会话（`sessions`）
+
+```bash
+# 列出当前测试会话（加 --all 查看全部会话）
+dsh-tavern play sessions [--all] --json
+
+# 回退最新一轮，或回退到指定轮次
+dsh-tavern play rollback <sessionId> [--turn <n>] --json
+```
+
+### 7. 人物卡检查与管理（`dsh-tavern card`）
+
+与 `dsh-tavern play` 共用同一套自动鉴权与 `--json` / `--url` / `--token` 连接选项，适合在自动化测试前后检查、克隆、导入导出或清理测试人物卡：
+
+```bash
+# 列出所有人物卡
+dsh-tavern card list --json
+
+# 检查人物卡内容（默认摘要；--field 查单字段；--full 输出完整对象）
+dsh-tavern card show "旅店.json" --json
+dsh-tavern card show "旅店.json" --field description --json
+dsh-tavern card show "旅店.json" --full --json
+
+# 查看人物卡开场白与绑定世界书
+dsh-tavern card openings "旅店.json" --json
+dsh-tavern card worldbook "旅店.json" --json
+
+# 导入、导出、复制、重命名与删除（删除必须带 --yes 确认）
+dsh-tavern card import ./card.json [--replace "旅店.json"] --json
+dsh-tavern card export "旅店.json" --out ./backup.json --json
+dsh-tavern card duplicate "旅店.json" --name "旅店-测试副本" --json
+dsh-tavern card rename "旅店-测试副本" "旅店-测试副本2" --json
+dsh-tavern card delete "旅店-测试副本2" --yes --json
+```
+
+### 8. 读取前台轨迹与后台轨迹（`trace`）
 
 ```bash
 # 同时获取前后台轨迹（结构化事件 + 请求摘要）
