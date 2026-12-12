@@ -49,6 +49,7 @@
 | 插件 | 作者 | 简介 |
 | --- | --- | --- |
 | [dsh-tavern-worldbook-panel](https://github.com/bigmalove/dsh-tavern-worldbook-panel) | bigmalove | 加强版世界书面板：提供换书、开关条目、大窗编辑、查找替换、常用条目、文件夹分类与移动端标签页 |
+| [dsh-bubble-lite](https://github.com/ActivityTime/dsh-bubble-lite) | ActivityTime | 独立对话气泡渲染插件：不依赖舞台角色表，按 `【名字】（动作）〈译文〉「台词」` 格式渲染气泡，支持头像、稳定配色与复用酒馆配音后台 |
 | [dsh-tavern-chat-search](https://github.com/clanso/dsh-tavern-chat-search) | clanso | 搜对话：在右侧栏按关键词或自然语言情节描述搜索长对话，点击结果跳转并高亮原句 |
 | [dsh-tavern-message-actions](https://github.com/NianPrime/dsh-tavern-message-actions) | NianPrime | 消息操作插件：提供复制、历史正文编辑、分支、删除与按轮回退功能 |
 | [dsh-tavern-extras](https://github.com/Lindemellis/dsh-tavern-extras) | Lindemellis | 附加功能包：支持「编辑上一条发言」一键回退重发，以及带子 Agent 审阅的长篇写作模式 |
