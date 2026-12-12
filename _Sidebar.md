@@ -3,7 +3,7 @@
 **快速上手**
 
 - [产品概览](产品概览)
-- [与 SillyTavern、TauriTavern 的区别](与-SillyTavern、TauriTavern-的架构区别)
+- [与 SillyTavern、TauriTavern 的区别](和-SillyTavern、TauriTavern-的差异是什么)
 - [安装与启动](安装与启动)
 - [配置文字模型](配置第一个文字模型)
 - [完成第一次游玩](完成第一次游玩)
