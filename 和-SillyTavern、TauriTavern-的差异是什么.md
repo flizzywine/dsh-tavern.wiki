@@ -4,7 +4,7 @@ SillyTavern 与 TauriTavern 属于 **Chatbot 架构**（TauriTavern 以 Rust + T
 
 两者最核心的分野不在界面，而在**上下文如何构造、信息如何供给给模型，以及复杂任务由谁执行**。DSH Tavern 的各项核心体验优势，均直接源自这套架构差异。
 
-[![Agent 架构 vs Chatbot 架构](https://raw.githubusercontent.com/wiki/flizzywine/dsh-tavern/images/agent-vs-chatbot-architecture.png)](https://raw.githubusercontent.com/wiki/flizzywine/dsh-tavern/images/agent-vs-chatbot-architecture.png)
+[![Agent 架构 vs Chatbot 架构](https://raw.githubusercontent.com/wiki/flizzywine/dsh-tavern/images/agent-vs-chatbot-architecture-v2.png)](https://raw.githubusercontent.com/wiki/flizzywine/dsh-tavern/images/agent-vs-chatbot-architecture-v2.png)
 
 ---
 
