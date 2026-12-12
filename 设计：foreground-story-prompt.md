@@ -114,7 +114,7 @@
 
 system 附加指令在请求组装时读取，启用且非空时放在最前面，卡片 Agent 同样适用。修改或清空在下一次请求生效，因此修改它会改变请求前缀。
 
-来源：[conversation-initialization.js](https://github.com/flizzywine/dsh-tavern/blob/main/tavern-plugin/lib/domain/conversation-initialization.js)、[play-card-snapshots.js](https://github.com/flizzywine/dsh-tavern/blob/main/tavern-plugin/lib/domain/play-card-snapshots.js)、[foreground-orchestration-strategies.js](https://github.com/flizzywine/dsh-tavern/blob/main/tavern-plugin/lib/domain/foreground-orchestration-strategies.js)、[user-profile.js](https://github.com/flizzywine/dsh-tavern/blob/main/tavern-plugin/lib/tools/user-profile.js)、[system-append.js](https://github.com/flizzywine/dsh-tavern/blob/main/tavern-plugin/lib/domain/system-append.js)。
+来源：[conversation-initialization.js](https://github.com/flizzywine/dsh-tavern/blob/main/tavern-plugin/lib/domain/conversation-initialization.js)、[play-card-snapshots.js](https://github.com/flizzywine/dsh-tavern/blob/main/tavern-plugin/lib/domain/play-card-snapshots.js)、[foreground-orchestration-strategies.js](https://github.com/flizzywine/dsh-tavern/blob/main/tavern-plugin/lib/domain/foreground-orchestration-strategies.js)、`user-profile.js`（已随长期偏好退役移除）、[system-append.js](https://github.com/flizzywine/dsh-tavern/blob/main/tavern-plugin/lib/domain/system-append.js)。
 
 2026-10-01 验证：相关测试共 71 项通过，客户端构建检查通过。真实 DSH Agent 配合本地脚本模型验证连续三次请求：偏好只进入 system 且保持快照，system 附加指令修改、清空在下一次请求生效。另覆盖各卡片入口、旧会话补入、默认关闭、草案排除，以及管理工具与默认注入条目的分离；未调用付费模型。
 

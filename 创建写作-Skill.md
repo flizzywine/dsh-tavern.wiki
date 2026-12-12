@@ -26,4 +26,4 @@ Agent：引用写作教学材料 → 明确要求创建 Skill
 
 <a id="m04--section-5"></a>
 
-[创建并保存可复用 Skill](创建并保存可复用-Skill) · [持续 Guide](持续-Guide)
+[创建并保存可复用 Skill](创建并保存可复用-Skill) · [侧边导演与 Guide 队列](持续-Guide)
