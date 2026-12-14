@@ -1,21 +1,33 @@
 # SD WebUI / Forge
 
-SD WebUI / Forge是可选的生图渠道，只需配置自己实际使用的服务。
-
-[![SD WebUI / Forge 配置（旧版示例）](https://raw.githubusercontent.com/wiki/flizzywine/dsh-tavern/images/image-sd.jpg)](https://raw.githubusercontent.com/wiki/flizzywine/dsh-tavern/images/image-sd.jpg)
-
 <a id="g09--section-1"></a>
+
+## 连接
+
+启动启用了 API 的 WebUI 或 Forge，常见本机地址 `http://127.0.0.1:7860`。免鉴权实例选无需鉴权，有密码的实例按部署选择 Basic 或网关鉴权。
+
 <a id="g09--section-2"></a>
 
-1. 打开「设置 → 配图」，选择该渠道。
-2. 先启动已有的 SD WebUI / Forge 服务及 API，再连接并设置相应参数。
-3. 检查连接；确认费用并开启配图功能后，手动生成一张图片或开启「自动配图」，检查附件是否成功保存。
+## 生成与编辑
+
+默认生成路径 `/sdapi/v1/txt2img`，带一张原图时用 `/sdapi/v1/img2img`。在 WebUI 或 Forge 服务端选择 checkpoint，插件沿用服务当前加载的模型。确认 API 路由开放再测试。
 
 <a id="g09--section-3"></a>
+
+## 采样
+
+`steps` 默认 20，范围 1–200。`cfg` 默认 7，范围 0–50。`sampler` 默认 `Euler a`，名称需要服务器支持。未指定种子时按随机生成。单次请求一张。
+
 <a id="g09--section-4"></a>
 
-本地模型与服务需自行准备，不是点击渠道后自动安装。
+## 尺寸
+
+`size` 填宽高或留空。`aspectRatio` 可选填比例。先用小尺寸和一张验证显存，再增加分辨率。本地出现显存不足时将出图并发改为 1。
 
 <a id="g09--section-5"></a>
 
-[开启并配置配图](开启并配置配图) · [选择画风与画面尺寸](选择画风与画面尺寸) · [生成失败与保存失败恢复](生成失败与保存失败恢复) · [检查连接与选择模型](检查连接与选择模型)
+## 排错
+
+网页能打开但接口 404 时检查 API 是否开启，检查反向代理前缀。提示找不到采样器时用服务端列出的完整名称。
+
+[各渠道地址、默认模型和参考上限](配图渠道参数表) · [检测连接](检查连接与选择模型) · [配图手册](开启并配置配图)

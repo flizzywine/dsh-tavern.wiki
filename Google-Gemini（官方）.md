@@ -1,23 +1,33 @@
 # Google Gemini（官方）
 
-Google Gemini（官方）是可选的生图渠道，只需配置自己实际使用的服务。
-
-[![Google Gemini（官方） 配置（旧版示例）](https://raw.githubusercontent.com/wiki/flizzywine/dsh-tavern/images/image-gemini.jpg)](https://raw.githubusercontent.com/wiki/flizzywine/dsh-tavern/images/image-gemini.jpg)
-
 <a id="g02--section-1"></a>
+
+## 连接
+
+选择「Google Gemini 原生」，默认根地址 `https://generativelanguage.googleapis.com/v1`。使用原生图片模型 ID，例如 `gemini-3.1-flash-image`。填渠道 API Key 后原生鉴权使用 `x-goog-api-key`。
+
 <a id="g02--section-2"></a>
 
-1. 打开「设置 → 配图」，选择该渠道。
-2. 选择「Google Gemini（官方）」，填写 Google 提供的 Key 和模型。
-3. 检查连接；确认费用并开启配图功能后，手动生成一张图片或开启「自动配图」，检查附件是否成功保存。
+## 接口
+
+`googleApiMode` 默认 `generateContent`，请求由模型 ID 拼接，按图片输出模式读取返回的图片部分。`interactions` 使用另一套输入和响应结构，默认路径 `/interactions`，可在显示的生成接口路径中覆盖。按账号实际支持的端点选择。
 
 <a id="g02--section-3"></a>
+
+## 尺寸
+
+`imageSize` 是分辨率档位，如 `1K`、`2K`、`4K`。`aspectRatio` 是画面宽高比，如 `2:3`。两者可独立填写。留空时按请求计算，精确尺寸任务取兼容规格。
+
 <a id="g02--section-4"></a>
 
-Google Gemini 原生渠道使用 Gemini 原生接口。采用 `chat/completions` 的生图中转服务时，在「生图后端 → 在线服务」选择「Banana / Gemini 聊天兼容中转」，或选择「自定义兼容渠道」并将 API 协议设为「Gemini Chat」。按服务商说明填写 API 根地址、模型与鉴权，再检查连接。
+## 参考图
 
-[内置配图插件的渠道说明](https://github.com/flizzywine/dsh-tavern/blob/main/tavern-plugin/packages/dsh-tavern-image-bundled/README.md)
+最多 4 张输入。按顺序添加角色、服装、场景，写清分别需要保留什么。检查结果时留意模型是否把参考构图也照搬进了新场景。
 
 <a id="g02--section-5"></a>
 
-[开启并配置配图](开启并配置配图) · [选择画风与画面尺寸](选择画风与画面尺寸) · [生成失败与保存失败恢复](生成失败与保存失败恢复) · [检查连接与选择模型](检查连接与选择模型)
+## 排错
+
+原生请求遇到 404，先核对基础版本和模型 ID 是否支持所选接口。中转只提供 `/chat/completions` 时选 Banana / Gemini 聊天兼容。
+
+[各渠道地址、默认模型和参考上限](配图渠道参数表) · [检测连接](检查连接与选择模型) · [配图手册](开启并配置配图)
