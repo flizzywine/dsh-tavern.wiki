@@ -29,6 +29,7 @@
 | [dsh-tavern-knock-knock](https://github.com/dearacknowl/dsh-tavern-knock-knock) | dearacknowl | 敲敲门（长局后续提醒）：记录约定、托办与来信，到时间提醒正文触发后续事件 |
 | [character-archives](https://github.com/WhichWitchWin/character-archives) | WhichWitchWin | 人物档案馆：让 NPC 记住各自知道与不知道的信息，避免角色串知 |
 | [dsh-tavern-narrative-anchor](https://github.com/yao00jun/dsh-tavern-narrative-anchor) | yao00jun | 叙事锚定与多维记忆管理插件（Narrative Anchor v2） |
+| [narrative-anchor](https://github.com/ActivityTime/narrative-anchor) | ActivityTime | 叙事锚定与多维记忆管理插件（Narrative Anchor System）：大纲路线、当前状态与多级记忆树，适配 DSH Desktop 3.0 / Plugin API v2 |
 | [dsh-tavern-lwb](https://github.com/Sophiacyl/dsh-tavern-lwb) | Sophiacyl | LWB Bridge（基于 LittleWhiteBox 小白X）：提供受限 State2、便携记忆包导入导出、手动总结候选与只读宏模板 |
 | [dsh-ruby-runtime](https://github.com/Roivasu/dsh-ruby-runtime) | Roivasu | RUBY 卡周期分析执行器：按卡内 `RubyAnalyzer` 契约在后台自动排期执行分析并将结果回注到下一轮，不改卡、不写世界书 |
 
