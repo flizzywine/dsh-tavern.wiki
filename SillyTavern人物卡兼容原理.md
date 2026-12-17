@@ -41,6 +41,14 @@ DSH Tavern 采取了明确的单向解耦原则：
    - 后台结算落盘或变量发生合法变更后，宿主将最新变量视图与本轮变更回执实时推送至右侧常驻状态栏及楼层内嵌视图，让状态栏始终忠实反映当前世界状态。
    - 对于复杂变量卡，兼容层进一步支持渐进式减负：将确定性的机械计算与派生推导下沉由程序自动维护，并按阶段收敛后台视野，让老卡零成本兼容、复杂新卡同样保持长局稳态。
 
+### 跨社区人物卡的前台结算
+
+DSH Tavern 的游玩与 MVU 结算路径没有按人物卡来源社区拦截的规则。把「前台结算」理解为主模型随正文输出变量变更时，需要看本局由谁结算。游玩开局依据卡片的 MVU 资源或开场内容识别 MVU。由宿主管理的 MVU 局先提交正文，再针对待结算楼层执行后台变量更新。兼容层只向宿主加载的官方 MVU 核心显示「随 AI 输出」，用来避免该核心再走一次「额外模型解析」。这一兼容设置不改变宿主的后台结算路径。[开局识别](https://github.com/flizzywine/dsh-tavern/blob/fd2d4ca83969b2fa20fbedc6b92e178da6dd5ab1/tavern-plugin/lib/domain/conversation-initialization.js#L139-L144) · [正文提交后启动结算](https://github.com/flizzywine/dsh-tavern/blob/fd2d4ca83969b2fa20fbedc6b92e178da6dd5ab1/tavern-plugin/lib/domain/foreground-handoff.js#L131-L165) · [MVU 结算目标](https://github.com/flizzywine/dsh-tavern/blob/fd2d4ca83969b2fa20fbedc6b92e178da6dd5ab1/tavern-plugin/lib/domain/mvu-settlement-engine.js#L26-L40) · [官方核心的设置视图](https://github.com/flizzywine/dsh-tavern/blob/fd2d4ca83969b2fa20fbedc6b92e178da6dd5ab1/tavern-plugin/src/client/helper-model.js#L107-L140)
+
+- **卡内脚本**按启用状态、类型和脚本内容处理。被识别为宿主已接管的 MVU 核心加载脚本会跳过。兼有业务逻辑的脚本若包含可识别的 MVU 核心导入，兼容层会去掉该导入，保留其余逻辑。其他符合加载条件的 Helper 脚本仍走脚本运行时，实际效果取决于其依赖能否加载以及接口是否受支持。[脚本筛选与诊断](https://github.com/flizzywine/dsh-tavern/blob/fd2d4ca83969b2fa20fbedc6b92e178da6dd5ab1/tavern-plugin/lib/domain/tavern-helper-scripts.js#L95-L137)
+- **外部服务**自行决定是否接受请求。卡内功能若依赖第三方绑定域名或来源的校验，校验失败会影响该外部功能。[已知兼容边界](#七已知兼容边界)
+- **隔离与确认**按实际操作生效。兼容脚本的帧存储按人物卡与会话限定，非信任模式使用浏览器沙箱。脚本自更新流程仅处理当前会话的人物卡，整卡替换需玩家确认。[脚本帧与存储](https://github.com/flizzywine/dsh-tavern/blob/fd2d4ca83969b2fa20fbedc6b92e178da6dd5ab1/tavern-plugin/src/client/runtime/helper-script-runtime.js#L472-L483) · [替换目标检查](https://github.com/flizzywine/dsh-tavern/blob/fd2d4ca83969b2fa20fbedc6b92e178da6dd5ab1/tavern-plugin/lib/rpc/cards.js#L21-L47) · [更新确认](https://github.com/flizzywine/dsh-tavern/blob/fd2d4ca83969b2fa20fbedc6b92e178da6dd5ab1/tavern-plugin/src/client/modules/script-card-update.js#L144-L153)
+
 ---
 
 ## 四、酒馆助手（TavernHelper）兼容原理
