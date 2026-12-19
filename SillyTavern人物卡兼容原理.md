@@ -89,8 +89,9 @@ DSH Tavern 的游玩与 MVU 结算路径没有按人物卡来源社区拦截的�
 
 #### 世界书与设置的并发保存
 
-- 每个编辑器使用自己的读取版本。同一份世界书或设置的不同字段可以并入，同一字段发生冲突时，先重读再应用自己的改动。原生世界书缓存的副本携带读取版本，复制件保存后使用自己的版本。导出文件保留世界书数据，移除内部读取凭据。[PR #2109](https://github.com/flizzywine/dsh-tavern/pull/2109)
-- 直接改名适用于独立兼容世界书。只有该次另存成功，并且原书和另存目标仍是该次操作对应的文件，才会删除原书。占名、文件被替换或多个改名重叠时会保全原书。若要删除保留下来的原书，请重新读取并明确确认删除。[改名和删除规则](https://github.com/flizzywine/dsh-tavern/blob/455e7c68bc88b45b78827eecaabc59d7b643536e/tavern-plugin/lib/st-compat/worldinfo-handler.js)
+- 每个编辑器使用自己的读取版本。ST 整本保存和兼容设置保存可以合并不同字段，同一字段发生冲突时，先重读再应用自己的改动。即使用原名和原内容重建世界书，也要重新读取后再编辑。不同网关读取独立世界书时，内容和编辑凭据来自同一次提交。若其他网关仍在写入并提示重试，请稍后重新读取。原生世界书缓存的副本携带读取版本，复制件保存后使用自己的版本。导出 JSON 只包含世界书数据。[并发保存](https://github.com/flizzywine/dsh-tavern/pull/2109) · [读取凭据与来源检查](https://github.com/flizzywine/dsh-tavern/pull/2169)
+- ST、TavernHelper 和工作台的资料库世界书写入使用同一资源队列。Helper 条目补丁使用 `getWorldbook` 返回的 `version`，遇到冲突时重新读取。工作台改名和删除会校验确认时看到的版本。合并世界书首次写入本局前，若任一成员已被替换，需重新读取合并视图。已有本局快照时，后续修改继续保存到本局。[兼容世界书接口说明](https://github.com/flizzywine/dsh-tavern/blob/bedad92c28d78b0f86b3869d91f02a365eaa137c/docs/tavern-helper-api-coverage.md#兼容世界书读取保存与合并)
+- ST 的两步改名适用于独立兼容世界书。续删要匹配该次另存，并核对原书和目标书的提交版本。已登记的另存遇到失败、交错、文件被替换或网关重启后，缺少有效凭据的迟到删除会被拒绝。要删除保留下来的原书，请重新读取并明确确认删除。[兼容改名和删除保护](https://github.com/flizzywine/dsh-tavern/pull/2164)
 - 脚本通过整卡替换流程编辑当前人物卡的世界书时，读取会优先返回待提交版本。玩家批准整卡替换后才写入资料库，已有对话继续使用自己的固定快照。排查直接保存内嵌世界书的问题时，分别重读资料库和本局快照，核对两边保存结果。[人物卡暂存与确认](https://github.com/flizzywine/dsh-tavern/blob/455e7c68bc88b45b78827eecaabc59d7b643536e/tavern-plugin/src/client/modules/script-card-update.js#L120-L224)
 
 ### 5.2 虚拟上下文、斜杠命令与原生模块垫片
