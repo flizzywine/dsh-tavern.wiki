@@ -4,7 +4,7 @@
 
 - [产品概览](产品概览)
 - [与 SillyTavern、TauriTavern 的区别](和-SillyTavern、TauriTavern-的差异是什么)
-- [开发者：外部 Agent 的任务与源码导航](开发者：外部 Agent 的任务与源码导航)
+- [开发者：外部 Agent 的任务与源码导航](开发者：外部-Agent-的任务与源码导航)
 - [开发者：设计文档](开发者：设计文档)
 
 **2. 下载与安装**
