@@ -20,7 +20,7 @@
 
 在仓库运行 `node examples/dshcard-hello/build.mjs`，导入生成的「阿芙拉」并开一局。示例含卡片、素材和一个显示本幕氛围的卡内插件。完整舞台可以参考大肥鱼。
 
-[阿芙拉示例源码](https://github.com/flizzywine/dsh-tavern/tree/main/examples/dshcard-hello) · [大肥鱼舞台示例](DSH-人物卡开发实例：大肥鱼)
+[阿芙拉示例源码](https://github.com/flizzywine/dsh-tavern/tree/main/examples/dshcard-hello) · [大肥鱼舞台示例](DSH-人物卡开发实例：大肥鱼) · [程序型人物卡开发指南（林微 v2.0）](程序型人物卡开发指南)
 
 <a id="dshcard-guide--section-4"></a>
 <a id="dshcard-guide--section-5"></a>

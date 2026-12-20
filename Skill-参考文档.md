@@ -10,15 +10,7 @@
 
 [对应 Skill](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/card-to-mvu/SKILL.md)
 
-- [AI 检定规则（dsh-rules v2）](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/card-to-mvu/references/dice-rules.md)
 - [MVU 卡格式约定](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/card-to-mvu/references/mvu-format.md)
-
-## 将现有人物卡改写为程序主导型 AI 游戏卡
-
-[对应 Skill](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/card-to-program-driven/SKILL.md)
-
-- [原卡结构化审计与架构迁移指南](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/card-to-program-driven/references/audit-and-architecture.md)
-- [权威宿主接口契约、抽象骨架与一键打包](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/card-to-program-driven/references/skeletons-and-checklist.md)
 
 ## 新建人物卡
 
@@ -45,6 +37,13 @@
 [对应 Skill](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/polish-card/SKILL.md)
 
 - [审稿标准](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/polish-card/references/review-standards.md)
+
+## 制作程序型人物卡
+
+[对应 Skill](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/program-driven-card/SKILL.md)
+
+- [程序型人物卡架构与宿主接口参考](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/program-driven-card/references/architecture-and-hooks.md)
+- [目录结构、打包规范与验收清单](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/program-driven-card/references/package-and-checklist.md)
 
 ## 舞台
 
@@ -76,13 +75,14 @@
 - [页面合同](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage/references/page-contract.md)
 - [示例](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage/references/page-example.md)
 - [舞台卡页面](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage/references/pages.md)
-- [卡自带插件用舞台：演写死的小插曲、换场景、轮末按钮](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage/references/plugin-stage.md)
+- [插件用舞台：故事插曲与独立玩法](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage/references/plugin-stage.md)
 - [本机显示与阅读](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage/references/setup-local-ui.md)
 - [开场画面](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage/references/setup-openings.md)
 - [开舞台](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage/references/setup-quickstart.md)
 - [开关与皮肤](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage/references/setup-switches.md)
 - [常见任务](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage/references/setup-tasks.md)
 - [分享人物卡](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage/references/sharing.md)
+- [分层光照（借舞台的玩法场景随剧情换光）](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage/references/stage-relight.md)
 - [配音后端](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage/references/voice-backend.md)
 - [声音克隆](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage/references/voice-clone.md)
 - [声音数据](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/stage/references/voice-data.md)
@@ -107,4 +107,3 @@
 - [插件开发：发布与一键安装](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/tavern-plugin/references/plugin-publishing.md)
 - [Tavern 插件常见用法](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/tavern-plugin/references/plugin-recipes.md)
 - [插件开发：后台任务与任务表](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/tavern-plugin/references/plugin-tasks.md)
-- [程序型 MVU 与世界书闸门](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/tavern-plugin/references/programmatic-mvu-worldbook.md)
