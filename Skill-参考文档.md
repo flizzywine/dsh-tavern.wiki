@@ -10,6 +10,7 @@
 
 [对应 Skill](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/card-to-mvu/SKILL.md)
 
+- [AI 检定规则（dsh-rules v2）](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/card-to-mvu/references/dice-rules.md)
 - [MVU 卡格式约定](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/card-to-mvu/references/mvu-format.md)
 
 ## 将现有人物卡改写为程序主导型 AI 游戏卡
@@ -106,3 +107,4 @@
 - [插件开发：发布与一键安装](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/tavern-plugin/references/plugin-publishing.md)
 - [Tavern 插件常见用法](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/tavern-plugin/references/plugin-recipes.md)
 - [插件开发：后台任务与任务表](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/tavern-plugin/references/plugin-tasks.md)
+- [程序型 MVU 与世界书闸门](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/tavern-plugin/references/programmatic-mvu-worldbook.md)
