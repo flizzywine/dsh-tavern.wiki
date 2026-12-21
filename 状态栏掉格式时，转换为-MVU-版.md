@@ -1,6 +1,6 @@
 # 状态栏掉格式时，转换为 MVU 版
 
-> 格式、字段与限制以 [Skill 参考原文](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/card-to-mvu/references/mvu-format.md) 为准。本页侧重使用流程。
+> 格式、字段与限制以 [Skill 参考原文](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/adapt-dsht/references/mvu-format.md) 为准。本页侧重使用流程。
 
 正文内状态栏反复掉格式，或希望把变量更新交给后台时，可以把人物卡转成 MVU 版。
 
@@ -14,7 +14,7 @@
 
 1. 在卡片工作台选择“把人物卡转成 MVU 版”，选择目标人物卡；默认直接改这张卡，想保留原卡时先说明，Agent 会先复制一份。
 2. 说明需要保留哪些状态字段、初始值和变化规则；检查 Agent 的转换方案。
-3. Agent 按 card-to-mvu 流程拆分变量初值、后台更新规则与只读状态栏，并保留图片和人物设定。
+3. Agent 按 `adapt-dsht` 流程拆分变量初值、后台更新规则与只读状态栏，并保留图片和人物设定。
 4. 用转换后的卡新开一局，检查初始状态栏。
 5. 进行一轮会改变状态的行动，等待后台结算，对照变量回执和右侧状态是否更新。
 

@@ -6,11 +6,14 @@
 
 [安装与更新](https://github.com/flizzywine/dsh-tavern#快速开始) · [Wiki 首页](Home) · [功能索引](功能索引)
 
-## 人物卡转 MVU
+## 适配 DSH Tavern 人物卡（标准 MVU / 程序化升级）
 
-[对应 Skill](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/card-to-mvu/SKILL.md)
+[对应 Skill](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/adapt-dsht/SKILL.md)
 
-- [MVU 卡格式约定](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/card-to-mvu/references/mvu-format.md)
+- [程序型人物卡架构与宿主接口参考](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/adapt-dsht/references/architecture-and-hooks.md)
+- [AI 检定规则（dsh-rules v2）](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/adapt-dsht/references/dice-rules.md)
+- [MVU 卡格式约定](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/adapt-dsht/references/mvu-format.md)
+- [目录结构、打包规范与验收清单](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/adapt-dsht/references/package-and-checklist.md)
 
 ## 新建人物卡
 
@@ -37,13 +40,6 @@
 [对应 Skill](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/polish-card/SKILL.md)
 
 - [审稿标准](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/polish-card/references/review-standards.md)
-
-## 制作程序型人物卡
-
-[对应 Skill](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/program-driven-card/SKILL.md)
-
-- [程序型人物卡架构与宿主接口参考](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/program-driven-card/references/architecture-and-hooks.md)
-- [目录结构、打包规范与验收清单](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/program-driven-card/references/package-and-checklist.md)
 
 ## 舞台
 
@@ -107,3 +103,4 @@
 - [插件开发：发布与一键安装](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/tavern-plugin/references/plugin-publishing.md)
 - [Tavern 插件常见用法](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/tavern-plugin/references/plugin-recipes.md)
 - [插件开发：后台任务与任务表](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/tavern-plugin/references/plugin-tasks.md)
+- [程序型 MVU 与世界书闸门](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/tavern-plugin/references/programmatic-mvu-worldbook.md)

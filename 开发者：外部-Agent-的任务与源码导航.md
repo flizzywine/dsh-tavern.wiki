@@ -27,7 +27,7 @@
 
 ### 1. 制作、修改、校验、转换或打包人物卡
 
-**先用**：在专用目录初始化工作台，使用 `tavern_read_card`、`tavern_update_card`、`tavern_validate_card`；转换用 `card-to-mvu`，格式与打包用 `create-dsh-card`。两者的入口文件分别是 [`card-to-mvu/SKILL.md`](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/card-to-mvu/SKILL.md) 和 [`create-dsh-card/SKILL.md`](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/create-dsh-card/SKILL.md)。
+**先用**：在专用目录初始化工作台，使用 `tavern_read_card`、`tavern_update_card`、`tavern_validate_card`；MVU / 程序化适配用 `adapt-dsht`，舞台与打包用 `create-dsh-card`。两者的入口文件分别是 [`adapt-dsht/SKILL.md`](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/adapt-dsht/SKILL.md) 和 [`create-dsh-card/SKILL.md`](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/create-dsh-card/SKILL.md)。
 
 **边界**：可以修改卡内容、已知格式、MVU 和公开卡包。未知扩展先读原始字段并保留未修改数据。工作台只负责编辑与静态校验；浏览器脚本、正文和真实结算转到隔离对局。
 

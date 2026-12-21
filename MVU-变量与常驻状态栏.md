@@ -1,6 +1,6 @@
 # MVU 变量与常驻状态栏
 
-> 格式、字段与限制以 [Skill 参考原文](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/card-to-mvu/references/mvu-format.md) 为准。本页侧重使用流程。
+> 格式、字段与限制以 [Skill 参考原文](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/adapt-dsht/references/mvu-format.md) 为准。本页侧重使用流程。
 
 MVU 卡将变量更新放在后台，状态栏可以常驻右侧展示。
 
