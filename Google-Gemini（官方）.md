@@ -4,7 +4,9 @@
 
 ## 连接
 
-选择「Google Gemini 原生」，默认根地址 `https://generativelanguage.googleapis.com/v1`。使用原生图片模型 ID，例如 `gemini-3.1-flash-image`。填渠道 API Key 后原生鉴权使用 `x-goog-api-key`。
+新增渠道时，选择「Google Gemini 原生」使用 `https://generativelanguage.googleapis.com/v1`，选择「Google Gemini · Interactions」使用 `https://generativelanguage.googleapis.com/v1beta`。两者都默认填入 `gemini-nano-banana-3`（Nano Banana 3）。填写渠道 API Key 后，插件通过 `x-goog-api-key` 鉴权。
+
+已有渠道继续使用保存的模型 ID。要切换到 Nano Banana 3，请将「模型」改为 `gemini-nano-banana-3`，再点「保存并测试连接」。[Google 官方图片生成指南](https://ai.google.dev/gemini-api/docs/image-generation)
 
 <a id="g02--section-2"></a>
 
