@@ -4,7 +4,7 @@
 
 原生版以 Android 原生 Node 运行酒馆，内置应用 WebView、运行依赖、移动布局及常用卡片兼容样式，首次启动无需联网。安装后打开「DSH Tavern Beta」，默认在服务就绪后直接进入酒馆；在酒馆根页 **2 秒内连按两次返回键** 可回到启动界面，在启动界面按返回键退到后台（服务继续运行）。首次游玩仍需在酒馆里配置文字模型并导入人物卡。
 
-[下载原生 APK 1.0.0-beta.7](https://github.com/flizzywine/dsh-tavern/releases/download/v3.5/dsh-tavern-beta-1.0.0-beta.7.apk) · [最新 Release](https://github.com/flizzywine/dsh-tavern/releases/latest) · [当前发布信息](https://github.com/flizzywine/dsh-tavern/blob/main/android/native/latest.json)
+[下载原生 APK v3.7-rc8](https://github.com/flizzywine/dsh-tavern/releases/download/v3.7/dsh-tavern-beta-v3.7-rc8.apk) · [最新 Release](https://github.com/flizzywine/dsh-tavern/releases/latest) · [当前发布信息](https://github.com/flizzywine/dsh-tavern/blob/main/android/native/latest.json)
 
 - 原生版与旧 DSHA APK、Termux 数据独立。切换方案前，先在旧环境导出人物卡和存档，再到新环境导入。
 
