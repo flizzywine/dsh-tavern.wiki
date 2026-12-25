@@ -27,11 +27,11 @@
 
 ### 1. 制作、修改、校验、转换或打包人物卡
 
-**先用**：在专用目录初始化工作台，使用 `tavern_read_card`、`tavern_update_card`、`tavern_validate_card`；MVU / 程序化适配用 `adapt-dsht`，舞台与打包用 `create-dsh-card`。两者的入口文件分别是 [`adapt-dsht/SKILL.md`](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/adapt-dsht/SKILL.md) 和 [`create-dsh-card/SKILL.md`](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/create-dsh-card/SKILL.md)。
+**先用**：在专用目录初始化工作台，用 `tavern_json` 的 `read`、`patch`、`validate` 读取、修改和校验人物卡。MVU 与程序化适配用 `adapt-dsht`，舞台与打包用 `create-dsh-card`。两者的入口文件分别是 [`adapt-dsht/SKILL.md`](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/adapt-dsht/SKILL.md) 和 [`create-dsh-card/SKILL.md`](https://github.com/flizzywine/dsh-tavern/blob/main/presets/tavern/skills/create-dsh-card/SKILL.md)。
 
 **边界**：可以修改卡内容、已知格式、MVU 和公开卡包。未知扩展先读原始字段并保留未修改数据。工作台只负责编辑与静态校验；浏览器脚本、正文和真实结算转到隔离对局。
 
-**实现入口**：[`card-mcp.js`](https://github.com/flizzywine/dsh-tavern/blob/main/tavern-plugin/lib/card-mcp.js) `createCardWorkbenchRuntime`；[`card-editing.js`](https://github.com/flizzywine/dsh-tavern/blob/main/tavern-plugin/lib/tools/card-editing.js) `registerCardEditingTools`；[`card-migration.js`](https://github.com/flizzywine/dsh-tavern/blob/main/tavern-plugin/lib/tools/card-migration.js) `registerCardMigrationTools`。
+**实现入口**：[`card-mcp.js`](https://github.com/flizzywine/dsh-tavern/blob/main/tavern-plugin/lib/card-mcp.js) `createCardWorkbenchRuntime`；[`json-resource.js`](https://github.com/flizzywine/dsh-tavern/blob/main/tavern-plugin/lib/tools/json-resource.js) `registerJsonResourceTool`；[`card-migration.js`](https://github.com/flizzywine/dsh-tavern/blob/main/tavern-plugin/lib/tools/card-migration.js) `registerCardMigrationTools`。
 
 **确认**：工具列表、写入回执和重读字段一致；开场与 MVU 条目正确；卡包资产和外部依赖可以区分。
 

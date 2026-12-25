@@ -1,6 +1,6 @@
 # 在其他 Agent 中复用卡片工作台
 
-无需复制 Skill 或重写工具，只需维护 DSH Tavern 这一套卡片工作台能力，就能通过本地 stdio MCP 和目录级配置，在 AGY、Codex 等外部 Agent 中**按需挂载**人物卡 Skill 与全部 `tavern_*` 工具——只在指定的卡片目录生效，不污染其他代码仓库。
+无需复制 Skill 或重写工具，只需维护 DSH Tavern 这一套卡片工作台能力，就能通过本地 stdio MCP 和目录级配置，在 AGY、Codex 等外部 Agent 中**按需挂载**人物卡 Skill 与卡片工作台 MCP 工具——只在指定的卡片目录生效，不污染其他代码仓库。
 
 ## 前置条件
 
@@ -22,7 +22,7 @@ mkdir -p ~/tavern-cards
 dsh-tavern card workspace init ~/tavern-cards
 ```
 
-2. 用 **AGY** 或 **Codex** 打开 `~/tavern-cards` 并新开会话，卡片工作台 Skill 和 17 个 `tavern_*` 工具会自动挂载。
+2. 用 **AGY** 或 **Codex** 打开 `~/tavern-cards` 并新开会话，卡片工作台 Skill 和下文列出的 MCP 工具会自动挂载。
 3. 切回其他代码仓库时，这些 Skill 和 MCP 进程不会加载，不占上下文。
 
 ### 初始化会生成什么
@@ -84,13 +84,23 @@ Agent 会自动运行 `dsh-tavern card workspace init` 完成配置，并提示�
 
 ## 可用工具概览
 
-`dsh-tavern card mcp` 直接复用 DSH Tavern 卡片工作台的同一套工具实现，不需要先启动酒馆 Web 服务：
+当前版本的 `dsh-tavern card mcp` 通过 stdio 提供以下 9 个工具，无需启动酒馆 Web 服务。酒馆内置卡片工作台还可使用宿主提供的工具。
 
-- **资源导航**：`tavern_list_resources`（列出人物卡 / 世界书 / 预设，切换当前默认人物卡）
-- **人物卡读写与校验**：`tavern_read_card`、`tavern_update_card`、`tavern_replace_card_text`、`tavern_copy_card`、`tavern_validate_card`、`tavern_set_card_cover`
-- **世界书与预设**：`tavern_lorebook`、`tavern_preset`
-- **MVU 与迁移审计**：`tavern_mvu_overview`、`tavern_apply_mvu`、`tavern_audit_card`、`tavern_pack_dshcard`
-- **记忆与 Skill**：`tavern_memory`、`tavern_read_skill_reference`、`tavern_read_skill`、`tavern_save_skill`
+| 工具 | 用途 |
+| --- | --- |
+| `tavern_list_resources` | 列出人物卡、独立世界书与预设，或用 `selectCard` 切换当前默认人物卡。 |
+| `tavern_json` | 读写 `cards/`、`worldbooks/` 和 `presets/` 下的 JSON 资源。省略 `path` 时默认操作当前人物卡。 |
+| `tavern_apply_mvu` | 为人物卡装配或调整 MVU 初值、更新规则和面板。 |
+| `tavern_style_reference` | 检索和精读文风参考。 |
+| `tavern_set_card_cover` | 设置人物卡封面。 |
+| `tavern_memory` | 管理改卡长期偏好与可复用的排错经验。 |
+| `tavern_read_skill_reference` | 读取 Skill 的参考文件。 |
+| `tavern_read_skill` | 读取 Skill 正文。 |
+| `tavern_save_skill` | 保存可复用的 Skill。 |
+
+用 `tavern_json` 的 `outline` 看结构，`read` 按 JSON Pointer 读取字段，`search` 定位文本，`patch` 原子更新字段或局部改写文本，`validate` 校验资源。空白工作台可用 `patch` 加 `createName` 新建卡片。`copy` 复制人物卡及封面，`isolateWorldbook` 复制共享的独立世界书并把副本绑定到当前卡。
+
+用 `tavern_style_reference` 的 `list` 查看人物卡绑定和剧本库列表，`search` 按待改段落或场景描述查找相似片段，`grep` 按关键词或正则查找，`read` 按段号精读。可用 `path` 指定剧本库材料或本地文本文件。检索时省略 `path`，会按绑定设置选择人物卡参考或已启用的全局参考。没有选中的参考或参考无法读取时，会搜索剧本库。
 
 ---
 
