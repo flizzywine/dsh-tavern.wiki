@@ -2,7 +2,7 @@
 
 **5 分钟上手**
 
-[安装与启动](安装与启动) → [配置第一个文字模型](配置第一个文字模型) → [完成第一次游玩](完成第一次游玩)（想先了解定位与差异可看 [产品概览](产品概览) · [和 SillyTavern、TauriTavern 的差异是什么](和-SillyTavern、TauriTavern-的差异是什么)）
+[安装与启动](安装与启动) → [配置第一个文字模型](配置第一个文字模型) → [完成第一次游玩](完成第一次游玩) · [DSH酒馆 · PC端新手教程（B站视频）](https://www.bilibili.com/video/BV1KtSEz6ExJ/)（想先了解定位与差异可看 [产品概览](产品概览) · [和 SillyTavern、TauriTavern 的差异是什么](和-SillyTavern、TauriTavern-的差异是什么)）
 
 ## 按模块查找文档
 
